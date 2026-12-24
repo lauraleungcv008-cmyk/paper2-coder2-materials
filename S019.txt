@@ -1,0 +1,450 @@
+S019
+UGI CORP /PA/
+2019-07-03
+
+=== MAIN DOCUMENT ===
+8-K
+
+1
+
+d771183d8k.htm
+
+8-K
+
+UNITED STATES
+
+SECURITIES AND EXCHANGE COMMISSION
+
+WASHINGTON, D.C. 20549
+
+FORM
+8-K
+
+CURRENT
+REPORT
+
+Pursuant to Section 13 or 15(d)
+
+of The Securities Exchange Act of 1934
+
+Date of Report (Date of earliest event reported): July 2, 2019
+
+UGI Corporation
+
+(Exact
+name of registrant as specified in its charter)
+
+Pennsylvania
+
+(State or other jurisdiction
+of incorporation)
+
+1-11071
+
+(Commission
+File Number)
+
+23-2668356
+
+(I.R.S. Employer
+Identification No.)
+
+460 No. Gulph Road, King of Prussia, Pennsylvania
+
+(Address of principal executive offices)
+
+19406
+
+(Zip Code)
+
+Registrants telephone number, including area code: 610
+
+337-7000
+
+Not Applicable
+
+Former name or former address, if changed since last report
+
+Securities registered pursuant to Section 12(b) of the Act:
+
+Title of each class:
+
+Trading
+
+Symbol(s):
+
+Name of each exchange
+
+on which registered:
+
+Common Stock, without par value
+
+UGI
+
+New York Stock Exchange, Inc.
+
+Check the appropriate box below if the Form
+8-K
+filing is intended to simultaneously
+satisfy the filing obligation of the registrant under any of the following provisions:
+
+☐
+
+Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)
+
+☐
+
+Soliciting material pursuant to Rule
+14a-12
+under the Exchange Act (17
+CFR
+240.14a-12)
+
+☐
+
+Pre-commencement
+communications pursuant to Rule
+14d-2(b)
+under the Exchange Act (17 CFR
+240.14d-2(b))
+
+☐
+
+Pre-commencement
+communications pursuant to Rule
+13e-4(c)
+under the Exchange Act (17 CFR
+240.13e-4(c))
+
+Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this
+chapter) or Rule
+12b-2
+of the Securities Exchange Act of 1934 (§240.12b of this chapter).
+
+Emerging growth
+company ☐
+
+If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period
+for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐
+
+Item 1.01.
+
+Entry Into a Material Definitive Agreement.
+
+Purchase and Sale Agreements
+
+On July 2,
+2019, UGI Energy Services, LLC, a Pennsylvania limited liability company (UGIES), Columbia Midstream & Minerals Group, LLC, a Delaware limited liability company (Seller), UGI Corporation, a Pennsylvania corporation
+(UGI), solely for the purpose of providing a limited parent guarantee of a portion of the purchase price, and TransCanada PipeLine USA Ltd., a Nevada corporation (Seller Guarantor), solely for the purpose of providing a
+limited parent guarantee of Sellers indemnification obligations, entered into a Purchase and Sale Agreement (the Columbia PSA), pursuant to which UGIES, an indirect, wholly owned subsidiary of UGI, will acquire 100% of the
+outstanding membership interests in Columbia Midstream Group, LLC, a Delaware limited liability company (Columbia), from Seller, an indirect, wholly owned subsidiary of TC Corporation, for $1.187 billion in cash, subject to
+customary post-closing adjustments. Concurrently with the execution of the Columbia PSA, UGIES, Seller and Seller Guarantor, solely for the purpose of providing a limited parent guarantee of Sellers indemnification obligations, also entered
+into a separate Purchase and Sale Agreement, dated as of July 2, 2019 (the Pennant PSA, and together with the Columbia PSA, the PSAs), pursuant to which UGIES will acquire Columbias 47.5% interest (the Pennant
+Interest, and together with the membership interests in Columbia, the Purchased Interests) in Pennant Midstream, LLC, a Delaware limited liability company (Pennant Midstream) for $88 million (together with the
+purchase price under the Columbia PSA, the Purchase Price). The transactions contemplated by the PSAs are collectively referred to herein as the Acquisition.
+
+The PSAs contain customary representations and warranties from the parties, and each party has agreed to customary covenants, including,
+covenants relating to (1) the conduct of business during the interim period between the execution of each of the PSAs and their respective closings, (2) the obligation to use best efforts to cause the Acquisition to be consummated,
+including that UGIES must take any and all steps necessary to eliminate any impediment under any applicable antitrust law, (3) UGIES commitment to use best efforts to obtain financing for a portion of the Purchase Price on the terms and
+conditions in the Commitment Letter (as defined below), (4) Sellers commitment to use commercially reasonable efforts to cooperate with and assist UGIES in connection with the financing, (5) the obligation to secure any required
+regulatory approvals and comply with any governmental requests during the transaction process and (6) Sellers obligation not to solicit or enter into any discussions regarding competing proposals involving disposition of the interests
+that are the subject of the Acquisition.
+
+UGIES has secured committed financing through a debt commitment letter, dated as of July 2, 2019
+(the Commitment Letter), with Credit Suisse AG and Credit Suisse Loan Funding LLC (together, Credit Suisse), pursuant to which Credit Suisse has committed to provide, subject to customary terms and conditions, a
+364-day
+senior unsecured bridge loan facility in an aggregate principal amount of up to $700 million, the proceeds of which would be required to be used to fund a portion of the Purchase Price. In addition, UGI
+has guaranteed up to $575 million of the purchase price under the Columbia PSA.
+
+Completion of the Acquisition is subject to certain
+customary conditions, including, among others: (1) there being no law or injunction prohibiting consummation of the transactions contemplated under the PSAs; (2) subject to specified materiality standards, the accuracy of certain
+representations and warranties of the other party and (3) compliance by the respective parties in all material respects with their respective covenants. In addition, the prior or simultaneous closing of the Columbia PSA is a condition to the
+closing of the Pennant PSA, and the acquisition of the Pennant Interest will not proceed if the parties do not complete the transactions contemplated by the Columbia PSA.
+
+The PSAs provide for certain termination rights for both UGIES and Seller. Either UGIES or Seller may terminate the applicable PSA (1) if
+any governmental entity issues an order prohibiting the sale of the interests to which that PSA relates, and such order becomes final and unappealable or (2) if the closing of the applicable PSA is not consummated by October 31, 2019. In
+addition, either party may terminate the applicable PSA if it is not in material breach of its representations and warranties thereunder and the other party has breached any of its representations and warranties, or failed to perform any of its
+covenants, such that the closing conditions would not be satisfied as of the time of termination and (i) such breach is incapable of being cured by October 31, 2019 or (ii), if such breach capable of being cured by October 31, 2019,
+the party in breach fails to cure such breach within thirty days of notice thereof.
+
+Under the terms of the PSAs, each party must
+indemnify the other party and its affiliates for all losses arising out of (1) any breach of such partys representations and warranties, and (2) any breach of any covenants or agreements of such party. In addition, Seller must
+indemnify UGIES for any tax liability relating to a time period prior to the closing of the Acquisition. Each of the representations and warranties in the PSAs will survive until the
+12-month
+anniversary of
+the closing date for the respective PSA to which it relates, except for (i) certain fundamental representations and warranties, which will survive indefinitely, and (ii) representations and warranties related to taxes, which will survive
+until the thirtieth day after the expiration of the applicable statute of limitations. UGIES ability to recover from Seller for indemnified claims, other than certain fundamental representations and warranties and representations and
+warranties related to taxes, is subject to certain customary restrictions, including a de minimis threshold, a deductible and a cap. Seller Guarantor has provided UGIES with a limited guarantee in favor of UGIES that guarantees Sellers
+indemnification payment obligations post-closing.
+
+The Columbia PSA is attached hereto as Exhibit 2.1 and is incorporated into this Item
+1.01 by reference. The Pennant PSA is attached hereto as Exhibit 2.2 and is incorporated into this Item 1.01 by reference. The foregoing summary of the PSAs has been included to provide investors with information regarding the terms of the PSAs and
+is qualified in its entirety by the terms and conditions of the Columbia PSA and the Pennant PSA, as applicable. It is not intended to provide any other factual information about UGI, UGIES, Seller, Seller Guarantor, Columbia, Pennant Midstream, or
+their respective subsidiaries and affiliates. Each PSA contains representations and warranties by each of the parties to the respective PSA, which were made only for purposes of such PSA and as of specified dates. The representations, warranties and
+covenants in each of the PSAs were made solely for the benefit of the parties to such PSA; may be subject to limitations agreed upon by the contracting parties, including being qualified by confidential disclosures made for the purposes of
+allocating contractual risk between the parties to such PSA instead of establishing these matters as facts; and may be subject to standards of materiality applicable to the contracting parties that differ from those applicable to investors.
+Investors should not rely on the representations, warranties and covenants or any descriptions thereof as characterizations of the actual state of facts or condition of UGI, UGIES, Seller, Seller Guarantor, Columbia, Pennant Midstream or any of
+their respective subsidiaries or affiliates. Moreover, information concerning the subject matter of the representations, warranties and covenants may change after the date of the PSAs, which subsequent information may or may not be fully reflected
+in UGIs public disclosures.
+
+Item 7.01.
+
+Regulation FD Disclosure.
+
+On July 2, 2019, UGI issued a press release announcing the execution of the PSAs. A copy of the press release is attached hereto as Exhibit
+99.1 to this Current Report on Form
+8-K
+and is incorporated into this Item 7.01 by reference. On July 3, 2019, UGI also posted to its website an investor presentation related to the Acquisition, which is
+included as Exhibit 99.2 to this Current Report on Form
+8-K
+and is incorporated into this Item 7.01 by reference.
+
+The information set forth in this Item 7.01 and the attached Exhibit 99.1 and Exhibit 99.2 shall not be deemed filed for purposes
+of Section 18 of the Securities Exchange Act of 1934, as amended.
+
+Item 9.01
+
+Financial Statements and Exhibits.
+
+(d) Exhibits
+
+Exhibit
+
+Number
+
+Description
+
+2.1
+
+Purchase and Sale Agreement, dated as of July 2, 2019, by and among UGI Energy Services, LLC, Columbia Midstream & Minerals Group, LLC, UGI Corporation and TransCanada PipeLine USA Ltd. *
+
+2.2
+
+Purchase and Sale Agreement  Pennant, dated as of July 2, 2019, by and among UGI Energy Services, LLC, Columbia Midstream & Minerals Group, LLC and TransCanada PipeLine USA Ltd. *
+
+99.1
+
+Press Release dated July 2, 2019.
+
+99.2
+
+Investor Presentation dated July 3, 2019.
+
+*
+
+The schedules have been omitted pursuant to Item 601(b)(2) of Regulation
+
+S-K
+and will be provided to the Securities and Exchange Commission upon request.
+
+Forward-Looking Statements
+
+All
+statements in this Current Report on Form
+8-K
+(and oral statements made regarding the subjects of this communication) other than historical facts are forward-looking statements. The safe harbor provisions
+under Section 27A of the Securities Act of 1933 and Section 21E of the Securities Exchange Act of 1934 do not apply to forward-looking statements made or referred to in this Current Report on Form
+
+8-K.
+UGI believes these forward looking statements to be reasonable as of todays date only. Without limiting the foregoing, forward-looking statements contained in this Current Report on Form
+8-K
+specifically include the expected closing, and the timing of such closing, of the Acquisition. Actual results may differ significantly because of risks and uncertainties that are difficult to predict and many of
+which are beyond UGIs control. These include whether the Acquisition will be completed, as expected or at all, and the timing of the Acquisition closing.
+
+These forward-looking statements are also affected by the risk factors, forward-looking statements and challenges and uncertainties described
+in UGIs Annual Report on Form
+10-K
+for the fiscal year ended September 30, 2018, and those set forth from time to time in UGIs filings with the U.S. Securities and Exchange Commission, which
+are available at www.ugicorp.com. Except as required by law, UGI expressly disclaims any intention or obligation to revise or update any forward-looking statements whether as a result of new information, future events or otherwise.
+
+SIGNATURES
+
+Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by
+the undersigned hereunto duly authorized.
+
+UGI CORPORATION
+
+Date: July 3, 2019
+
+By:
+
+/s/ Jessica A. Milner
+
+Jessica A. Milner
+
+Assistant Secretary
+
+=== EXHIBIT 99 (1) ===
+EX-99.1
+4
+d771183dex991.htm
+EX-99.1
+EX-99.1
+Exhibit 99.1
+UGI SUBSIDIARY TO ACQUIRE COLUMBIA MIDSTREAM GROUP, LLC FROM A
+SUBSIDIARY OF TC ENERGY CORPORATION
+VALLEY FORGE, Pa., July 2, 2019 – UGI Corporation (NYSE: UGI) announced that its subsidiary, UGI Energy Services, LLC, has
+signed a definitive agreement to acquire the equity interests of Columbia Midstream Group LLC, (“CMG”) from a subsidiary of TC Energy Corporation (NYSE: TRP) (“TC Energy”) for approximately $1.275 billion, subject to
+customary adjustments at closing. CMG holds five gathering systems, with capacity of roughly 2,675,000 MMBtu/day and 240 miles of pipeline, located in the southwestern core of the Appalachian Basin. The acquisition significantly expands UGI’s
+midstream portfolio and provides an opportunity to invest an additional $300 - $500 million over the next five years at attractive returns. The company expects the transaction to be EPS neutral in fiscal year 2020, and accretive beginning in
+fiscal year 2021 excluding transaction and integration costs.
+“We are very pleased to announce this important transaction as we continue to build a
+midstream business of scale,” said John L. Walsh, President and Chief Executive Officer of UGI. “This transaction expands our midstream capabilities in the prolific gas producing region of the Southwest Appalachian Basin and provides an
+initial investment into both wet gas gathering and processing. The CMG assets fit nicely into our strategy and further support our long-term commitments to shareholders of 6% - 10% adjusted EPS growth and 4% dividend growth.”
+Robert F. Beard, Executive Vice President, Natural Gas of UGI said, “Columbia Midstream Group is a well-run
+organization with a solid portfolio of strategic assets that enhance and build upon our existing business. We believe this acquisition is a great fit strategically, operationally and culturally, and are excited to welcome the CMG employees to the
+UGI family of companies.”
+Compelling Financial and Strategic Benefits
+The transaction offers compelling financial and strategic benefits for the near and long term:
+•
+Positions UGI Energy Services as a significant operator of midstream assets across the Marcellus and Utica
+production region from northeastern Pennsylvania through western Pennsylvania, eastern Ohio, and the panhandle of West Virginia;
+•
+Diversifies the business by giving UGI Energy Services access to wet gas gathering and processing while expanding
+our base of quality business partners and customers;
+•
+Creates synergies that will benefit UGI Energy Services’ midstream and retail marketing businesses as well
+as procurement opportunities for AmeriGas;
+•
+Expands our fee-based revenues;
+•
+Consistent with UGI’s intention to invest in natural gas assets, as we utilize the enhanced free cash flow
+following the previously announced AmeriGas Merger transaction;
+•
+Builds on our robust portfolio of free cash flow generating assets;
+•
+Supports our long-term annual commitments to shareholders of 6% - 10% adjusted EPS and 4% dividend growth; and
+•
+Accretive beginning in fiscal year 2021, excluding transaction and integration costs.
+Financing
+UGI Energy Services expects to fund this
+transaction with a combination of new debt at UGI Energy Services, a credit facility at UGI Corporation to support both this transaction and the
+1
+AmeriGas Merger transaction, and available liquidity at UGI. In connection with this transaction, UGI Energy Services has secured a commitment from Credit Suisse (USA) LLC to provide a
+$700 million bridge facility. UGI expects consolidated pro forma leverage, for both the completion of the AmeriGas Merger transaction and the acquisition of CMG, to be between 4.3x and 4.4x at closing and approximately 3.5x by the end of 2021.
+Closing Details
+The transaction is expected to
+close in UGI’s fiscal fourth quarter and is subject to customary regulatory and other closing conditions.
+Advisors
+Credit Suisse is serving as UGI’s financial advisor and Latham & Watkins LLP is serving as legal counsel.
+TC Energy Corporation retained Wells Fargo Securities to serve as its financial advisor in connection with the sale of its wholly-owned subsidiary Columbia
+Midstream Group, LLC.
+Investment Community Call
+UGI
+will hold a live Internet Audio Webcast of its conference call to discuss the proposed acquisition of Columbia Midstream Group, LLC at 9:00 AM ET on Wednesday, July 3, 2019. Interested parties may listen to the audio webcast both live and in
+replay on the Internet at http://www.ugicorp.com/investor-relations/events-and-presentations/default.aspx or at the company website
+at http://www.ugicorp.com under Investor Relations. A telephonic replay will be available from 12:00 PM ET on July 3, 2019 through 11:59 PM ET on July 10, 2019. The replay may be accessed at (866)
+393-4306, and internationally at (734) 385-2616, conference ID 4045479.
+About UGI Corporation
+UGI Corporation is a
+distributor and marketer of energy products and services. Through subsidiaries, UGI operates natural gas and electric utilities in Pennsylvania, distributes propane both domestically and internationally, manages midstream energy and electric
+generation assets in Pennsylvania, and engages in energy marketing in ten states, the District of Columbia and internationally in France, Belgium, the Netherlands and the UK. UGI, through subsidiaries, is the sole
+general partner and owns approximately 26% of AmeriGas, the nation’s largest retail propane distributor.
+About TC Energy Corporation
+TC Energy delivers the energy millions of people rely on every day to power their lives and fuel industry. Guided by core values of safety,
+responsibility, collaboration and integrity, TC Energy’s more than 7,000 people are committed to sustainably developing and operating pipeline, power generation and energy storage facilities across Canada, the United States and Mexico. TC
+Energy’s common shares trade on the Toronto (TSX) and New York (NYSE) stock exchanges under the symbol TRP. Visit TCEnergy.com and connect on social media to learn more.
+Investor Relations
+Brendan Heck, 610-337-1000 ext. 6608
+Alanna Zahora 610-337-1000 ext. 1004
+Shelly Oates,
+610-337-1000 ext. 3202
+2
+FORWARD-LOOKING STATEMENTS
+This press release contains certain forward-looking statements that management believes to be reasonable as of today’s date only. Actual results may
+differ significantly because of risks and uncertainties that are difficult to predict and many of which are beyond management’s control. You should read UGI’s Annual Report on Form 10-K for a more
+extensive list of factors that could affect results. Among them are adverse weather conditions, cost volatility and availability of all energy products, including propane, natural gas, electricity and fuel oil, increased customer conservation
+measures, the impact of pending and future legal proceedings, continued analysis of recent tax legislation, liability for uninsured claims and for claims in excess of insurance coverage, domestic and international political, regulatory and economic
+conditions in the United States and in foreign countries, including the current conflicts in the Middle East, and foreign currency exchange rate fluctuations (particularly the euro), the timing of development of Marcellus Shale gas production, the
+availability, timing and success of our acquisitions, commercial initiatives and investments to grow our business, our ability to successfully integrate acquired businesses and achieve anticipated synergies, the interruption, disruption, failure,
+malfunction, or breach of our information technology systems, including due to cyber-attack, the failure to realize the anticipated benefits of the transaction, the possible diversion of management time on issues related to the transaction, the risk
+that the requisite approvals to complete the transaction are not obtained, the performance of AmeriGas, and the potential need to address any reviews, investigations or other proceedings by governmental authorities or shareholder actions. UGI
+undertakes no obligation to release revisions to its forward-looking statements to reflect events or circumstances occurring after today.
+3
+
+=== EXHIBIT 99 (2) ===
+EX-99.2
+5
+d771183dex992.htm
+EX-99.2
+EX-99.2
+Exhibit 99.2
+Acquisition of Columbia Midstream Group, LLC July 3, 2019
+About This Presentation All statements in this presentation (and oral statements made regarding the subjects of
+this communication) other than historical facts are forward-looking statements. The safe harbor provisions under Section 27A of the Securities Act of 1933 and Section 21E of the Securities Exchange Act of 1934 do not apply to
+forward-looking statements made or referred to in this presentation. These forward-looking statements rely on a number of assumptions concerning future events and are subject to a number of uncertainties and factors, many of which are outside the
+control of UGI and AmeriGas, which could cause actual results to differ materially from such statements. Forward-looking information includes, but is not limited to: statements regarding the expected benefits of the proposed transaction to UGI and
+its shareholders and to AmeriGas and its unitholders; the anticipated completion of the proposed transaction and the timing thereof; the expected future growth, dividends and distributions of the combined company; and plans and objectives of
+management for future operations. While UGI believes that the assumptions concerning future events are reasonable, it cautions that there are inherent difficulties in predicting certain important factors that could impact the future performance or
+results of its business. Among the factors that could cause results to differ materially from those indicated by such forward-looking statements are: the failure to realize the anticipated costs savings, synergies and other benefits of the
+transaction; the possible diversion of management time on transaction-related issues; the risk that the requisite approvals to complete the transaction are not obtained; local, regional and national economic conditions and the impact they may have
+on UGI, AmeriGas and their customers; changes in tax laws that impact MLPs and the continued analysis of recent tax legislation; conditions in the energy industry, including cost volatility and availability of all energy products, including propane,
+natural gas, electricity and fuel oil as well as increased customer conservation measures; adverse weather conditions; the financial condition of UGI’s and AmeriGas’ customers; any non-performance by
+customers of their contractual obligations; changes in customer, employee or supplier relationships; changes in safety, health, environmental and other regulations; liability for uninsured claims and for claims in excess of insurance coverage;
+domestic and international political, regulatory and economic conditions in the U.S. and in foreign countries, including the current conflicts in the Middle East; foreign currency exchange rate fluctuations (particularly the euro); the timing of
+development of Marcellus Shale gas production; the results of any reviews, investigations or other proceedings by government authorities; addressing any reviews, investigations or other proceedings by government authorities or shareholder actions;
+the performance of AmeriGas; and the interruption, disruption, failure, malfunction or breach of UGI’s or AmeriGas’ information technology systems, including due to cyber-attack. These forward-looking statements are also affected by the
+risk factors, forward-looking statements and challenges and uncertainties described in each of UGI’s and AmeriGas’ Annual Reports on Form 10-K for the fiscal year ended September 30, 2018, and
+those set forth from time to time in each entity’s filings with the SEC, which are available at www.ugicorp.com and www.amerigas.com, respectively. Except as required by law, UGI and AmeriGas expressly disclaim any intention or obligation to
+revise or update any forward-looking statements whether as a result of new information, future events or otherwise. UGI CORPORATION 2
+Transaction Summary Transaction Structure UGI Energy Services, LLC (“UGIES”), a wholly-owned
+subsidiary of UGI Corporation (NYSE: UGI), will acquire Columbia Midstream Group (“CMG”), a wholly-owned subsidiary of TC Energy, for $1.275 billion in cash, subject to customary adjustments at closing UGIES and TC Energy have agreed
+to treat the transaction as an asset purchase for tax purposes CMG Assets A network consisting of five newly built natural gas gathering systems and one processing plant in southwestern PA, eastern OH, and the panhandle of WV One of the systems,
+Pennant, is co-owned (47%) with Hilcorp and Williams Corp. Underpinned by long-term take-or-pay contracts with high quality
+producers Enhances, and builds upon, our existing business and establishes a full scale midstream platform Accretive Transaction Neutral to EPS in fiscal year 2020, accretive beginning in 2021, excluding transaction-related and integration expenses
+Significant, identified projects to grow EBITDA over the next 5 years Financing Transaction will be funded by a combination of new debt issued at UGIES, UGI Corporation, and available liquidity at UGI Corporation In connection with this transaction,
+UGIES has obtained a commitment with Credit Suisse to provide a $700 million bridge facility Consolidated UGI pro forma leverage expected to be between 4.3x and 4.4x at closing and approximately 3.5x by end of 2021 Closing Expected to close in
+UGI’s 2019 fiscal fourth quarter, subject to regulatory approvals and customary closing conditions UGI CORPORATION 3
+UGI Corporation’s Strategy This transaction is in-line with our
+overall strategy ✓ Build businesses of scale Be the preferred provider in all markets ✓ Leverage our position as the last link in energy distribution ✓ Protect and enhance our brands ✓ Leverage successful programs and
+services across the corporation Capitalize on synergies and leverage ✓ Gain efficiencies strengths ✓ Expand further into midstream Seek new international markets ✓ Organic growth sets the foundation Grow earnings through
+acquisitions, capital ✓ Invest in adjacent geographies, leveraging our experience projects, and organic growth and products ✓ Manage risk when investing in new areas or products ✓ Focus on cash flow, limit commodity exposure,
+and execute UGI CORPORATION Grow and Deliver Value ✓ Aspects of the strategy directly impacted by this 4
+Grow and Deliver Value Establishes scaled Adds significant scale and scope of operations to UGI’s existing
+natural gas midstream platform for midstream business in the Appalachian Basin growth Expands base of quality business partners and customers Provides UGI with a full suite of midstream services, including
+in-basin transportation, dry and wet gas gathering, and natural gas processing Cash flows supported Weighted average contract life of ~9 years; ~65% take-or-pay by take-or-pay Existing contracts with 10 producers backed by strong credit ratings and high quality acreage
+contracts and acreage Situated in one of the most prolific natural gas basins with attractive well economics dedication Additional growth Opportunity to invest an additional $300—$500 million (to be funded from cash from opportunities
+operations) over the next 5 years at attractive returns in low-risk, organic projects including: Pipeline extensions to interstate pipelines Pipeline extensions upstream to the wellhead (in-field gathering) Compression expansion Synergies with UGI’s Supply and Logistics: Creates wholesale opportunities to assist producers in optimizing their downstream business access to the highest value
+market Retail Gas Marketing: Facilitates access to local supply sourced from producers shipping on the CMG gathering assets UGI CORPORATION 5
+Rich History of Successful Acquisitions and Integrations 3450 Total Shareholder Return CAGR (as of 3/31/19)
+2950 1 Year 5 Year 10 Year 20 Year Finagaz acquisition nearly doubles UGI Corp 26.8% 17.7% 16.5% 18.5% volume in France 2450 S&P 500 8.8% 10.8% 15.9% 6.0% S&P 500 Utilities 17.7% 10.5% 12.7% 7.5% % 1950 eturn S&P 400 Midcap 4.3% 8.7%
+16.5% 10.2% R Total Heritage acquisition 1450 Acquired gas utility Acquired TXU operations of PPL Corp’s NE gas Acquired utility 950 marketing operations of PG operation Energy Antargaz acquisition Columbia Propane 450 Acquisition Flaga
+acquisition -50 UGI S&P 500 UGI CORPORATION 6
+CMG Assets Initial Length Diameter Capacity System Asset Type
+In-service (miles) (in) (‘000 MMBtu/d) Big Pine Dry gas gathering 2013 67 20, 24 ~425 East Washington Infield gathering 2015 21 8, 12, 16 ~300 Gibraltar Dry gas gathering 2017 25 36 ~1,000 Majorsville Wet
+gas gathering 2010 46 16, 20 ~350 Gas gathering and ~600 (gathering)2 Pennant1 2014 82 16, 20, 24 processing ~240 (processing) 2 ~2,675 (gathering) Total ~240 (processing) Opportunity to invest an additional $300—$500 million over the next
+5 years at attractive returns Identified growth projects expected to increase CMG EBITDA over the next 5 years Several projects are already in commercial discussions Identified growth projects have a weighted CapEx multiple of 5-7x 1 CMG has a 47% interest in the Pennant system. 2 Reflects 100% of the capacity on the system. UGI CORPORATION 7
+Significant footprint in the Appalachian Basin TL-94&96 Auburn
+Marshlands TGP Union Dale Texas Creek Transco (Leidy) Ponderosa Pennant Sunbury Big Pine Mt. Bethel TGP TETCO Penn East (Under Development) Majorsville E. Washington Storage TETCO Gas Processing Power Plant Gibraltar LNG Peaking Facility TETCO
+Equitrans Existing UGIES assets CMG assets Complementary assets from both a geographic and product perspective, creating new opportunities to leverage UGI’s existing network Multiple downstream interconnections to interstate pipelines Note:
+Orange color denotes UGIES owned assets, green denotes CMG assets, and black denotes 3rd party assets UGI CORPORATION 8
+Strategic Platform Underpinned by Long-Term Contracts High quality assets with long-term fee-based contracts in one of North America’s most prolific regions Five recently constructed assets enhance our existing gathering business and bring UGI into processing, treating, and liquids handling
+services ~95% of CMG’s 2019E revenue is from take-or-pay contracts and acreage dedication with active operators in the Appalachian Basin Diversified customer base;
+90% of current contracts have tenor greater than 5 years Connectivity to key market hubs creates optimization opportunities Each system provides multiple interconnection or processing hubs enhancing producer net backs Allows customers to fill
+capacity commitments on interconnecting pipelines Strategically located assets adjacent to long-haul pipelines allows for future expansion 2019 Revenue Breakdown by contract profile and tenor Contract profile Contract Tenor Usage Other Usage 3% 3%
+4% >10 years <5 years 49% Acreage 6% dedication 5–8 years 28% 24% Take-or-Pay 8–10 years 66% 16% Systems located in the core regions of the Appalachian
+Basin Pennant Pennsylvania Ohio Big Pine East Washington Gibraltar Majorsville West Virginia UGI CORPORATION 9
+UGIES: Increasing Fee-Based Income 2013 Margin1 39% 61% Fee-Based Margin All Other Margin Anticipated pro forma 2023 Margin 19% 81% Fee-Based Margin All Other Margin 1Margin is a non-GAAP
+measure. Please see appendix for reconciliation. UGI CORPORATION 10
+Rebalancing Portfolio Mix Natural Gas expected to be a larger part of earnings composition in future years as
+70% of planned Capex is for the Natural Gas businesses Based on current outlook, LPG and Natural Gas will contribute equally to earnings by 2024 2020 Pro Forma Adjusted EPS 1 AmeriGas and CMG 40% 60% 2022 Pro Forma Adjusted EPS1 AmeriGas and CMG 44%
+56% 1Adjusted EPS is a non-GAAP measure. Excludes Corporate & Other. UGI CORPORATION 11
+Summary Transaction adds stable, visible cash flows underpinned by long-term take-or-pay contracts and acreage dedications with well-capitalized producers who hold some of the best acreage in the Appalachian Basin CMG complements UGI’s existing footprint in north-central and
+eastern PA and creates a full scale midstream platform with scale that can provide producers with a full suite of midstream services Identified opportunities to invest an additional $300—$500 million over the next 5 years Synergy
+opportunities for UGI’s downstream businesses created by CMG’s multiple downstream interconnections to interstate pipelines EPS neutral in fiscal year 2020, accretive beginning in fiscal year 2021, excluding transaction-related and
+integration expenses Transaction will be funded by a combination of new debt at UGIES and UGI Corporation, as well as available liquidity at UGI Corp Expected to close in the fourth quarter of fiscal year 2019, subject to customary regulatory and
+other closing conditions UGI CORPORATION 12
+Q&A
+Appendix
+UGI Supplemental Footnotes Management uses “Adjusted Earnings per Share” which is a non-GAAP financial measure, when evaluating UGI’s overall performance. For the periods presented, Adjusted Earnings per Share is earnings per share after excluding net
+after-tax gains and losses on commodity and certain foreign currency derivative instruments not associated with current period transactions (principally comprising changes in unrealized gains and losses on
+derivative instruments), Finagaz integration expenses, losses associated with extinguishments of debt and the remeasurement impact on net deferred tax liabilities from a change in French corporate income tax rate and U.S. tax reform legislation, and
+impairment of AmeriGas tradenames and trademarks. Volatility in net income at UGI can occur as a result of gains and losses on commodity and certain foreign currency derivative instruments not associated with current period transactions but included
+in earnings in accordance with U.S. generally accepted accounting principles (“GAAP”). Non-GAAP financial measures are not in accordance with, or an alternative to, GAAP and should be considered in
+addition to, and not as a substitute for, the comparable GAAP measures. Management believes that these non-GAAP measures provide meaningful information to investors about UGI’s performance because they
+eliminate the impact of (1) gains and losses on commodity and certain foreign currency derivative instruments not associated with current-period transactions and (2) other significant discrete items that can affect the comparison of
+period-over-period results. UGI CORPORATION 15
+Midstream & Marketing Total Margin ($ in millions) Year Ended September 30, 2013 2014 2015 2016
+2017 2018 Total Revenues $ 1,122.8 $ 1,473.7 $ 1,181.4 $ 876.6 $ 1,121.2 $ 1,421.7 Total Cost of Sales (927.3) (1,149.8) (872.4) (612.2) (856.7) (1,090.8) Net Margin $ 195.5 $ 323.9 $ 309.0 $ 264.4 $ 264.5 $ 330.9 Margin Breakdown: Commodity
+Marketing $ 57.6 $ 61.9 $ 60.6 $ 45.7 $ 48.8 $ 49.8 Natural Gas Mark eting 46.2 59.4 52.2 39.8 Retail Power Mark eting 11.4 2.5 8.4 5.9 Midstream 74.9 184.9 180.4 161.1 168.0 225.0 Power Generation 31.5 45.5 43.6 34.2 27.9 34.9 HVAC 31.5 31.7 24.4
+23.3 19.8 21.2 Net Margin $ 195.6 $ 323.9 $ 309.0 $ 264.4 $ 264.5 $ 330.9 UGI CORPORATION Margin excludes commodity derivative mark-to-market adjustments 16

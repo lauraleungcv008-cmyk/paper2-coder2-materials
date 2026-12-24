@@ -1,0 +1,315 @@
+S022
+WOLFSPEED, INC.
+2023-07-05
+
+=== MAIN DOCUMENT ===
+false
+
+0000895419
+
+0000895419
+
+2023-07-05
+
+2023-07-05
+
+UNITED STATES
+
+SECURITIES AND EXCHANGE COMMISSION
+
+Washington, D.C. 20549
+
+FORM
+8-K
+
+CURRENT REPORT
+
+Pursuant to Section 13 OR 15(d)
+
+of The Securities Exchange Act of 1934
+
+Date of Report (Date of Earliest Event Reported):
+July 5, 2023
+
+WOLFSPEED, INC.
+
+(Exact name of registrant as specified in its charter)
+
+North Carolina
+
+001-40863
+
+56-1572719
+
+(State or other jurisdiction
+of incorporation)
+
+(Commission
+
+File Number)
+
+(I.R.S. Employer
+Identification Number)
+
+4600 Silicon Drive
+
+Durham
+
+North Carolina
+
+27703
+
+(Address of principal executive offices)
+
+(Zip Code)
+
+(919)
+
+407-5300
+
+Registrant’s telephone number, including area code
+
+N/A
+
+(Former name or former address, if changed since last report)
+
+Check the appropriate box below if the Form
+8-K
+filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:
+
+☐
+
+Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)
+
+☐
+
+Soliciting material pursuant to Rule
+14a-12
+under the Exchange Act (17 CFR
+240.14a-12)
+
+☐
+
+Pre-commencement
+communications pursuant to Rule
+14d-2(b)
+under the Exchange Act (17 CFR
+240.14d-2(b))
+
+☐
+
+Pre-commencement
+communications pursuant to Rule
+13e-4(c)
+under the Exchange Act (17 CFR
+240.13e-4(c))
+
+Securities registered pursuant to Section 12(b) of the Act:
+
+Title of each class
+
+Trading
+Symbol
+
+Name of each exchange
+
+on which registered
+
+Common Stock, $0.00125 par value
+
+WOLF
+
+New York Stock Exchange
+
+Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (17 CFR §230.405) or Rule
+12b-2
+of the Securities Exchange Act of 1934 (17 CFR
+§240.12b-2).
+
+Emerging growth company
+☐
+
+If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐
+
+Item 1.01.
+
+Entry into a Material Definitive Agreement.
+
+On July 5, 2023 (the “
+Effective Date
+”), Wolfspeed, Inc. (the “
+Company
+”) and Renesas Electronics America Inc., a California corporation (“
+Renesas America
+”) entered into an Unsecured Customer Refundable Deposit Agreement (the “
+CRD Agreement
+”), pursuant to which Renesas America will provide to the Company up to $2 billion in unsecured deposits. Under the CRD Agreement, Renesas America committed to provide the Company (a) five business days after the Effective Date, an initial deposit in an aggregate principal amount of $1 billion (the “
+Initial Funding
+”) and (b) at the Company’s election during the calendar year of 2024, additional deposits in an aggregate principal amount of up to an additional $1 billion (“
+Additional Fundings
+” and, together with the Initial Funding, collectively the “
+Deposits
+”). Unless previously terminated in accordance with its terms, the CRD Agreement will mature on July 5, 2033, and the amount of the Deposits, together with accrued and unpaid interest, will be required to be paid to Renesas America at such time. Concurrently with the Company’s entry into the CRD Agreement, the Company also entered into a wafer supply agreement with Renesas Electronics Corporation, an affiliate of Renesas America (the “
+Wafer Supply Agreement
+”), which expires on December 31, 2033.
+
+The Deposits under the CRD Agreement will bear interest, payable on a semi-annual basis, at 6.00% per annum increasing to (a) 10% per annum during the continuance of a material supply shortage by the Company under the Wafer Supply Agreement and (b) 15% per annum during the continuance of a critical supply shortage by the Company under the Wafer Supply Agreement with 5% of such interest payable in-kind at the election of the Company.
+
+The Company may voluntarily prepay the Deposits, in whole or in part, at any time at a price equal to 106% of the principal amount of the Deposits being prepaid. Upon the occurrence of a change of control, Renesas America may require the Company to prepay the Deposits in whole at a price equal to (a) if such prepayment occurs on or before the first anniversary of the Effective Date, 114% of the principal amount of the Deposits being prepaid, (b) if such prepayment occurs after the first anniversary of the Effective Date, and on or before the second anniversary of the Effective Date, 113% of the principal amount of the Deposits being prepaid, (c) if such prepayment occurs after the second anniversary of the Effective Date, and on or before the third anniversary of the Effective Date, 112% of the principal amount of the Deposits being prepaid, (d) if such prepayment occurs after the third anniversary of the Effective Date, and on or before the fourth anniversary of the Effective Date, 110% of the principal amount of the Deposits being prepaid, (e) if such prepayment occurs after the fourth anniversary of the Effective Date, and on or before the fifth anniversary of the Effective Date, 109% of the principal amount of the Deposits being prepaid and (f) if such prepayment occurs after the fifth anniversary of the Effective Date, 106% of the principal amount of the Deposits being prepaid. All prepayments of Deposits will be accompanied by accrued and unpaid interest to, but excluding the date of prepayment.
+
+The CRD Agreement contains certain customary representations and warranties, affirmative covenants, negative covenants and events of default, including restrictions on the Company’s ability to incur debt and liens, consummate non-arm’s-length transactions with affiliates, mergers and consolidations whereby obligations under the CRD Agreement are not assumed, and change the nature of its business, in each case, subject to customary limitations, exceptions and thresholds.
+
+The obligations of the Company under the CRD Agreement will be guaranteed by the Company’s material, wholly-owned domestic subsidiaries, if any, subject to certain exceptions. As of the Effective Date, none of the Company’s subsidiaries guaranteed the obligations of the Company under the CRD Agreement.
+
+The above description of the CRD Agreement is a summary and is not complete. A copy of the CRD Agreement is filed as Exhibit 4.1 to this Current Report on Form
+8-K,
+and the above summary is qualified by reference to the terms of the CRD Agreement set forth in such exhibit.
+
+Item 2.03.
+
+Creation of a Direct Financial Obligation or an
+Off-Balance
+Sheet Arrangement.
+
+The information set forth under Item 1.01 “Entry into a Material Definitive Agreement” is incorporated into this Item 2.03 by reference.
+
+Item 7.01.
+
+Regulation FD Disclosures.
+
+On July 5, 2023, the Company and Renesas Electronics Corporation issued a joint press release relating to the $2,000,000,000 CRD Agreement, as described above under Item 1.01 “Entry into a Material Definitive Agreement.” A copy of the press release is attached as Exhibit 99.1 to this Current Report on Form
+8-K
+and is incorporated by reference into this Item 7.01.
+
+The information in this Item 7.01, including Exhibit 99.1, shall not be deemed “filed” for the purposes of Section 18 of the Securities Exchange Act of 1934, as amended, or otherwise subject to the liability of that section. Furthermore, the information in this report shall not be deemed incorporated by reference into the filings of the Company under the Securities Act of 1933, as amended.
+
+Item 9.01.
+
+Financial Statements and Exhibits.
+
+(d) Exhibits
+
+Exhibit
+No.
+
+Description of Exhibit
+
+4.1
+
+Unsecured Customer Refundable Deposit Agreement, dated as of July 5, 2023, between Wolfspeed, Inc. and Renesas Electronics America Inc.
+
+99.1
+
+Joint press release issued on July 5, 2023.
+
+104
+
+Cover Page Interactive Data File (embedded within the Inline XBRL document).
+
+SIGNATURE
+
+Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.
+
+WOLFSPEED, INC.
+
+By:
+
+/s/ Bradley D. Kohn
+
+Bradley D. Kohn
+
+Senior Vice President and General Counsel
+
+Date: July 5, 2023
+
+=== EXHIBIT 99 (1) ===
+EX-99.1
+3
+d526824dex991.htm
+EX-99.1
+EX-99.1
+Exhibit 99.1
+Renesas and Wolfspeed Sign 10 Year Silicon Carbide
+Wafer Supply Agreement
+Agreement
+Highlights:
+•
+Fortifies Renesas’ commitment to boost its power semiconductor roadmap
+•
+$2 Billion deposit to Wolfspeed secures supply agreement for both 150mm and 200mm silicon carbide wafers and
+supports Wolfspeed’s U.S. capacity expansion plans
+•
+Agreement supports adoption of silicon carbide in automotive, industrial and energy markets
+TOKYO, July 5, 2023 6:00 p.m. JST | Durham, N.C., July 5, 2023 5:00 a.m. EDT
+— Renesas Electronics Corporation (TSE:6723, “Renesas”), a premier supplier of advanced semiconductor solutions, and Wolfspeed, Inc. (NYSE: WOLF, “Wolfspeed”), the global leader in silicon carbide technology, today
+announced the execution of a wafer supply agreement and $2 billion (USD) deposit by Renesas to secure a 10 year supply commitment of silicon carbide bare and epitaxial wafers from Wolfspeed. The supply of high-quality silicon carbide wafers
+from Wolfspeed will pave the way for Renesas to scale production of silicon carbide power semiconductors starting in 2025. The signing ceremony of the agreement was held at Renesas’ headquarters in Tokyo between Hidetoshi Shibata, President and
+CEO of Renesas, and Gregg Lowe, President and CEO of Wolfspeed.
+The decade-long supply agreement calls for Wolfspeed to provide Renesas with 150mm
+silicon carbide bare and epitaxial wafers scaling in CY2025, reinforcing the companies’ vision for an industry-wide transition from silicon to silicon carbide semiconductor power devices. The agreement also anticipates supplying Renesas with
+200mm silicon carbide bare and epitaxial wafers after the recently announced John Palmour Manufacturing Center for Silicon Carbide (the “JP”) is fully operational.
+The need for more efficient power semiconductors, which supply and manage electricity, is dramatically
+increasing throughout automotive and industrial applications, spurred by the growth of electric vehicles (EVs) and renewable energy. Renesas is moving quickly to address the growing demand for power semiconductors by expanding its in-house manufacturing capacity. The company recently announced the restart of its Kofu Factory to produce IGBTs, and establishment of a silicon carbide production line at its Takasaki Factory.
+Compared to conventional silicon power semiconductors, silicon carbide devices enable higher energy efficiency, greater power density and a lower system cost.
+In an increasingly energy-conscious world, the adoption of silicon carbide is becoming ever more pervasive across multiple high-volume applications spanning EVs, renewable energy and storage, charging infrastructure, industrial power supplies,
+traction and variable speed drives.
+“The wafer supply agreement with Wolfspeed will provide Renesas with a stable, long-term supply base of
+high-quality silicon carbide wafers. This empowers Renesas to scale our power semiconductor offerings to better serve customers’ vast array of applications,” said Hidetoshi Shibata, President and CEO of Renesas. “We are now poised to
+elevate ourselves as a key player in the accelerating silicon carbide market.”
+“With the steepening demand for silicon carbide across the
+automotive, industrial and energy sectors, it’s critically important we have best-in-class power semiconductor customers like Renesas to help lead the global
+transition from silicon to silicon carbide,” said Gregg Lowe, President and CEO of Wolfspeed. “For more than 35 years, Wolfspeed has focused on producing silicon carbide wafers and high-quality power devices, and this relationship marks an
+important step in our mission to save the world energy.”
+The Renesas $2 billion deposit will help support Wolfspeed’s ongoing capacity
+construction projects including the JP, the world’s largest silicon carbide materials factory in Chatham County, North Carolina. The
+state-of-the-art, multi-billion-dollar facility is targeted to generate a more than
+10-fold increase from Wolfspeed’s current silicon carbide production capacity on its Durham, North Carolina campus. The facility will produce primarily 200mm silicon carbide wafers, which are 1.7x larger
+than 150mm wafers, translating into more chips per wafer and ultimately, lower device costs.
+###
+(Remarks) All names of products or services mentioned in this press release are trademarks or registered trademarks of their respective
+owners.
+About Renesas Electronics Corporation:
+Renesas Electronics Corporation (TSE: 6723) empowers a safer, smarter and more sustainable future where technology helps make our lives easier. The leading
+global provider of microcontrollers, Renesas combines our expertise in embedded processing, analog, power and connectivity to deliver complete semiconductor solutions. These Winning Combinations accelerate time to market for automotive, industrial,
+infrastructure and IoT applications, enabling billions of connected, intelligent devices that enhance the way people work and live. Learn more at renesas.com. Follow us on LinkedIn, Facebook, Twitter, YouTube, and
+Instagram.
+2
+About Wolfspeed, Inc.: Wolfspeed (NYSE: WOLF) leads the market in the worldwide adoption of silicon
+carbide and GaN technologies. We provide industry-leading solutions for efficient energy consumption and a sustainable future. Wolfspeed’s product families include silicon carbide materials, power devices and RF devices targeted for
+various applications such as electric vehicles, fast charging, 5G, renewable energy and storage, and aerospace and defense. We unleash the power of possibilities through hard work, collaboration and a passion for innovation. Learn more
+at www.wolfspeed.com.
+Twitter: @Wolfspeed
+LinkedIn: @Wolfspeed
+Forward Looking Statements:
+This press release contains forward-looking statements by Wolfspeed involving risks and uncertainties, both known and unknown, that may cause
+Wolfspeed’s actual results to differ materially from those indicated. Actual results may differ materially due to a number of factors, including risks associated with Wolfspeed’s expansion plans, including, among other things, design and
+construction delays and cost overruns, timing and amount of government incentives actually received, and delays or other difficulties in preparing for and ramping production; the risk of production or supply chain challenges that impact
+Wolfspeed’s ability to ship in sufficient quantities to satisfy customer requirements; the continued pace of the transition to using silicon carbide devices in electric vehicles and other industrial uses; Wolfspeed’s ability to develop and
+design silicon carbide devices that will continue to improve performance in broad markets; the risk that Wolfspeed may be unable to manufacture its products with sufficiently low cost to offer them at competitive prices or with acceptable margins;
+the risk that demand for silicon carbide will not grow as Wolfspeed expects; the rapid development of new technology and competing products that may impair demand or render Wolfspeed’s products obsolete; and other factors discussed in
+Wolfspeed’s filings with the Securities and Exchange Commission, including its report on Form 10-K for the year ended June 26, 2022, and subsequent filings. For additional product and company
+information, please refer to www.wolfspeed.com.
+###
+Media Contacts:
+Renesas Electronics
+Corporation
+Isamu Yamada
++81 3-6773-3001
+pr@renesas.com
+Wolfspeed, Inc.
+Melinda Walker
++1
+818-261-4585
+media@wolfspeed.com
+Investor Relations Contacts:
+Renesas
+Electronics Corporation
+Yuuki Oka
++81 3-6773-3002
+ir@renesas.com
+Wolfspeed, Inc.
+Tyler Gronbach
++1
+919-407-4820
+investorrelations@wolfspeed.com
+3

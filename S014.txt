@@ -1,0 +1,177 @@
+S014
+IDEAYA Biosciences, Inc.
+2023-05-16
+
+=== MAIN DOCUMENT ===
+false
+0001676725
+0001676725
+2023-05-12
+2023-05-12
+
+UNITED STATES
+
+SECURITIES AND EXCHANGE COMMISSION
+
+Washington, D.C. 20549
+
+FORM
+8-K
+
+CURRENT REPORT
+
+Pursuant to Section 13 or 15(d) of the
+
+Securities Exchange Act of 1934
+
+Date of Report (Date of earliest event reported):
+May 12, 2023
+
+IDEAYA Biosciences, Inc.
+
+(Exact name of registrant as specified in its charter)
+
+Delaware
+
+001-38915
+
+47-4268251
+
+(State or other jurisdiction
+of incorporation)
+
+(Commission
+File Number)
+
+(IRS Employer
+Identification Number)
+
+7000 Shoreline Court
+,
+Suite 350
+
+South San Francisco
+,
+California
+
+94080
+(Address of principal executive offices, including Zip Code)
+
+Registrant’s telephone number, including area code:
+(650)
+
+443-6209
+
+Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:
+
+☐
+Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)
+
+☐
+Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)
+
+☐
+Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))
+
+☐
+Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))
+
+Securities registered or to be registered pursuant to Section 12(b) of the Act.
+
+Title of each class
+
+Trading Symbol
+
+Name of each exchange on which registered
+
+Common Stock, $0.0001 par value per share
+
+IDYA
+
+The Nasdaq Global Select Market
+
+Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).
+
+Emerging growth company
+☒
+
+If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act.
+☒
+
+Item 1.01 Entry into a Material Definitive Agreement.
+
+On May 16, 2023, IDEAYA Biosciences, Inc. (the “Company”) announced that on May 12, 2023 it had entered into an Amendment No. 4 (“Amendment No. 4”) to the Clinical Trial Collaboration and Supply Agreement dated March 11, 2020 (the “Pfizer Agreement”) between the Company and Pfizer Inc. (“Pfizer”) relating to Pfizer’s supply of its investigational cMET inhibitor, crizotinib, in support of the Company’s ongoing Phase 1/2 clinical trial evaluating the Company’s investigational small molecule protein kinase C, or PKC, inhibitor darovasertib in combination with crizotinib in metastatic uveal melanoma, or MUM, patients. Amendment No. 4 amends the supply schedule of the Pfizer Agreement to increase the quantity of crizotinib provided by Pfizer to the Company at no cost.
+
+Additionally, on May 16, 2023, the Company announced that on May 12, 2023 it had entered into an Amendment No. 1 (“Amendment No. 1”) to the Clinical Trial Collaboration and Supply Agreement dated March 9, 2022 (the “Second Pfizer Agreement”) between the Company and Pfizer relating to Pfizer’s supply of crizotinib in support of the Company’s planned potential registration-enabling Phase 2/3 clinical trial evaluating darovasertib in combination with crizotinib in HLA-A2(-) MUM patients. Amendment No. 1 amends the supply schedule of the Second Pfizer Agreement to increase the defined quantity of crizotinib provided by Pfizer to the Company at no cost and to define an additional second quantity of crizotinib to be provided by Pfizer at a defined, non-refundable lump-sum cost to the Company.
+
+Item 1.02 Termination of a Material Definitive Agreement.
+
+Amendment No. 1 additionally terminates the Clinical Trial Collaboration and Supply Agreement dated March 9, 2022 (the “Third Pfizer Agreement”) between the Company and Pfizer relating to Pfizer’s supply of crizotinib in support of the Company’s potential Phase 1 clinical trial to evaluate darovasertib in combination with crizotinib in cMET driven tumors such as non-small cell lung cancer and/or hepatocellular carcinoma.
+
+The foregoing is only a summary description of the terms of Amendment No. 4 and Amendment No. 1, does not purpose to be complete and is qualified in its entirety by reference to Amendment No. 4 and Amendment No. 1, which will be filed as exhibits to the Company’s Quarterly Report on Form 10-Q for the fiscal quarter ended June 30, 2023.
+
+On May 16, 2023 the Company issued a press release announcing Amendment No. 4 and Amendment No. 1. The full text of the press release issued in connection with the announcement is furnished as Exhibit 99.1 to this Current Report on Form 8-K.
+
+Item 9.01 Financial Statements and Exhibits.
+
+(d)
+Exhibits.
+
+Exhibit No.
+
+Description
+
+99.1
+
+Press Release dated May 16, 2023
+
+SIGNATURES
+
+Pursuant to the requirements of the Securities Exchange Act of 1934, as amended, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.
+
+IDEAYA BIOSCIENCES, INC.
+
+Date: May 16, 2023
+
+By:
+
+/s/ Yujiro Hata
+
+Yujiro Hata
+
+President and Chief Executive Officer
+
+=== EXHIBIT 99 (1) ===
+EX-99.1
+2
+idya-ex99_1.htm
+EX-99.1
+EX-99.1
+Exhibit 99.1
+IDEAYA Expands Clinical Trial Collaboration and Supply Agreements with Pfizer
+to Support Registrational Trial Evaluating Darovasertib and Crizotinib Combination in First-Line Metastatic Uveal Melanoma
+
+Amended clinical trial collaboration and supply agreements with Pfizer to support evaluation of IDEAYA’s planned Phase 2/3 registrational clinical trial to evaluate Daro + Crizo in 1L MUM
+
+Initiating Phase 2/3 registrational trial in Q2 2023 for darovasertib and crizotinib combination in First-Line HLA-A2 negative MUM, with median PFS as primary endpoint for potential AA
+South San Francisco, CA, May 16, 2023 – IDEAYA Biosciences, Inc. (NASDAQ: IDYA), a precision medicine oncology company committed to the discovery and development of targeted therapeutics, announced that it has amended its clinical trial collaboration and supply agreements with Pfizer Inc. (NYSE: PFE) to support evaluation of darovasertib and crizotinib combination therapy in the company’s planned Phase 2/3 registrational clinical trial in MUM and to continue support of the company’s ongoing Phase 2 clinical trial in MUM.
+“We are grateful to have Pfizer’s continued support – including their clinical expertise as a collaboration partner and with respect to drug supply, as we target initiation of our Phase 2/3 registrational trial in Q2 2023 for the darovasertib and crizotinib combination in first-line HLA-A2 negative MUM, with PFS as primary endpoint for potential accelerated approval. The efficacy we observed in our Phase 2 clinical trial for first-line metastatic uveal melanoma patients suggests compelling clinical efficacy and a potential paradigm shift for treating MUM patients,” said Dr. Darrin Beaupre, M.D., Ph.D., Chief Medical Officer, IDEAYA Biosciences.
+IDEAYA is currently evaluating the combination of darovasertib, an investigational PKC inhibitor, and crizotinib, an investigational cMET inhibitor, in patients with metastatic uveal melanoma (MUM) in an ongoing Phase 2 clinical trial, pursuant to a clinical trial collaboration and supply agreement with Pfizer (Pfizer Agreement). IDEAYA reported updated clinical data from the ongoing Phase 2 expansion cohort which demonstrated robust clinical efficacy in first-line and any-line MUM patients with a manageable safety profile.
+IDEAYA plans to initiate a potential registration-enabling Phase 2/3 clinical trial in the second quarter of 2023 to evaluate the darovasertib and crizotinib combination in first-line MUM patients under a second clinical trial collaboration and supply agreement with Pfizer (Second Pfizer Agreement). The protocol for the registrational trial includes an integrated Phase 2/3 open-label study-in-study design in first-line MUM patients with an HLA-A*02:01 (HLA-A2) negative serotype. The clinical trial design includes a Phase 2 portion (~n=200) with progression free survival (PFS) as a primary endpoint for potential accelerated approval (AA). Patients enrolled in Phase 2 will continue on treatment within the same clinical trial and will be considered together with additional enrolled patients (n=~120) to evaluate OS in support of a potential Phase 3 confirmational approval.
+IDEAYA and Pfizer amended the Second Pfizer Agreement relating to the supply of crizotinib in support of IDEAYA’s planned potential registration-enabling Phase 2/3 clinical trial. Pursuant to the as-amended Second Pfizer Agreement, Pfizer will provide IDEAYA with a first defined quantity of crizotinib at no cost to the Company, as well as an additional second defined quantity of crizotinib at a lump-sum cost to IDEAYA. The Company anticipates that the supply of crizotinib under the Second Pfizer Agreement, as amended, will be sufficient to support the planned Phase 2 and Phase 3 portions of the Phase 2/3 registrational clinical trial.
+Separately, IDEAYA and Pfizer also amended the Pfizer Agreement relating to the supply of crizotinib in support of IDEAYA’s ongoing Phase 2 clinical trial evaluating darovasertib in combination with crizotinib in MUM patients. Pursuant to this amendment, Pfizer will continue to provide IDEAYA with an additional defined quantity of crizotinib at no cost to the Company.
+Under each of the Pfizer Agreement and the Second Pfizer Agreement, IDEAYA is the sponsor of the ongoing darovasertib and crizotinib Phase 2 clinical trial and the planned Phase 2/3 registrational trial, respectively. IDEAYA and Pfizer will jointly own clinical data from the combination studies and will also jointly own inventions, if any, relating to the combined use of darovasertib and crizotinib. IDEAYA and Pfizer have formed a joint development committee responsible for coordinating all regulatory and other activities under the agreement.
+IDEAYA owns or controls all commercial rights in its darovasertib program, including in MUM and in primary UM, subject to certain economic obligations pursuant to its exclusive, worldwide license to darovasertib with Novartis.
+__________________
+About IDEAYA Biosciences
+IDEAYA is a precision medicine oncology company committed to the discovery and development of targeted therapeutics for patient populations selected using molecular diagnostics. IDEAYA’s approach integrates capabilities in identifying and validating translational biomarkers with drug discovery to select patient populations most likely to benefit from its targeted therapies. IDEAYA is applying its early research and drug discovery capabilities to precision medicine targets, including synthetic lethality – which represents an emerging class of precision medicine targets.
+__________________
+Forward-Looking Statements
+This press release contains forward-looking statements, including, but not limited to, statements related to (i) timing of initiation of the darovasertib and crizotinib Phase 2/3 registrational clinical trial and (ii) the sufficiency of the supply of crizotinib for the Phase 2/3 registrational clinical trial. IDEAYA undertakes no obligation to update or revise any forward-looking statements. For a further description of the risks and uncertainties that could cause actual results to differ from
+those expressed in these forward-looking statements, as well as risks relating to the business of IDEAYA in general, see IDEAYA’s Quarterly Report on Form 10-Q filed on May 9, 2023 and any current and periodic reports filed with the U.S. Securities and Exchange Commission.
+___________________
+Investor and Media Contact
+IDEAYA Biosciences
+Paul Stone
+Senior Vice President and Chief Financial Officer
+investor@ideayabio.com

@@ -1,0 +1,137 @@
+S041
+DYNAVAX TECHNOLOGIES CORP
+2010-09-24
+
+=== MAIN DOCUMENT ===
+8-K
+
+1
+
+rrd286996.htm
+
+8-K
+
+UNITED STATES
+
+SECURITIES AND EXCHANGE COMMISSION
+
+Washington, D.C. 20549
+
+Form 8-K
+
+CURRENT REPORT
+
+Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934
+
+Date of Report (Date of earliest event reported): 09/23/2010
+
+Dynavax Technologies Corporation
+
+(Exact name of registrant as specified in its charter)
+
+Commission File Number: 001-34207
+
+Delaware
+
+33-0728374
+
+(State or other jurisdiction of
+
+(IRS Employer
+
+incorporation)
+
+Identification No.)
+
+2929 Seventh Street, Suite 100
+Berkeley, CA 94710-2753
+
+(Address of principal executive offices, including zip code)
+
+(510) 848-5100
+
+(Registrants telephone number, including area code)
+
+(Former name or former address, if changed since last report)
+
+Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:
+
+[ ]
+Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)
+
+[ ]
+Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)
+
+[ ]
+Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))
+
+[ ]
+Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))
+
+Item 8.01. Other Events
+
+On September 23, 2010, Dynavax Technologies Corporation (Dynavax) issued a press release titled "Dynavax Begins Phase 1b Study for Universal Flu Vaccine." A copy of the press release is attached as Exhibit 99.1 to this current report and is incorporated herein by reference.
+
+Item 9.01. Financial Statements and Exhibits
+
+(d) Exhibit
+Exhibit No. Description
+99.1 Press Release, dated September 23, 2010, titled "Dynavax Begins Phase 1b Study for Universal Flu Vaccine."
+
+SIGNATURES
+
+Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto
+duly authorized.
+
+Dynavax Technologies Corporation
+
+Date: September 24, 2010
+
+By:
+
+/s/ Michael S. Ostrach
+
+Michael S. Ostrach
+
+Vice President
+
+EXHIBIT INDEX
+
+Exhibit No.
+
+Description
+
+EX-99.1
+
+Press Release, dated September 23, 2010, titled "Dynavax Begins Phase 1b Study for Universal Flu Vaccine."
+
+=== EXHIBIT 99 (1) ===
+EX-99.1
+2
+rrd286996_32979.htm
+PRESS RELEASE, DATED SEPTEMBER 23, 2010, TITLED "DYNAVAX BEGINS PHASE 1B STUDY FOR UNIVERSAL FLU VACCINE."
+Exhibit 99.1
+DYNAVAX
+DYNAVAX TECHNOLOGIES
+2929 Seventh Street, Suite 100
+Berkeley, CA 94710
+Contact:
+Michael Ostrach
+Vice President and Chief Business Officer
+510-665-7257
+mostrach@dynavax.com
+DYNAVAX BEGINS PHASE 1B STUDY FOR UNIVERSAL FLU VACCINE
+Phase 1a Study of Novel Flu Component Completed
+BERKELEY, CA - September 23, 2010 - Dynavax Technologies Corporation (Nasdaq: DVAX) today announced that it has begun to immunize subjects in a Phase 1b clinical trial of its Universal Flu Vaccine candidate. The study will evaluate the safety of the combination of N8295, the novel component of Dynavax's Universal Flu vaccine candidate, and Novartis' investigational H5N1 avian influenza vaccine. N8295 is a fusion protein comprised of NP and M2e, two highly conserved influenza antigens covalently linked to Dynavax's proprietary second-generation TLR9 agonist.
+The Phase 1b study is being initiated six months ahead of schedule based on preliminary Phase 1a safety data on N8295 alone. In an ongoing Phase 1a trial initiated during the second quarter of 2010, no dose limiting toxicities were identified. The trial is assessing three dose levels of N8295, and all immunizations have been completed. Follow-up data will be available by year-end 2010.
+Establishing the safety -- first, of the novel component, N8295, and now, of the combination -- is key to the continued development of Dynavax's Universal Flu Vaccine. By assessing N8295 in combination with H5N1 vaccine, Dynavax expects to improve its understanding of the immunologic properties of the company's universal flu vaccine candidate in the absence of pre-existing immunity to the H5N1 flu strain in human subjects. With additional positive data from both the Phase 1a and 1b studies, Dynavax plans to design a proof-of-concept study to generate data that could trigger Novartis' option on joint development and commercialization of the product.
+"Our success in moving forward to a Phase 1b study ahead of plan was a result of the positive preliminary data produced in the first safety study. Equally important, however, was close coordination of Novartis with our team and its commitment to supply H5N1 vaccine to meet the accelerated schedule," said Tyler Martin, Dynavax President and Chief Medical Officer.
+Principal Investigator, Dr. John E. Ervin, will conduct the study at The Center for Pharmaceutical Research in Kansas City, MO. A total of 15 subjects will be divided into three different dose groups of N8295, each dose of which will be combined with the same amount of H5N1 vaccine. All subjects will receive two immunizations, separated by one month. Preliminary data is expected to be available early in 2011. Subjects will continue to be monitored for approximately one year.
+-more-
+Dynavax's Universal Flu Vaccine is designed to offer protection against divergent influenza strains as well as to increase the efficacy of an inactivated influenza vaccine. Preclinical data have confirmed the expected immunogenicity and mechanistic effects of the vaccine candidate's novel components. The production of cytotoxic T-cells by NP and cytotoxic antibodies by M2e have been demonstrated in preclinical studies, as has an increase in neutralizing antibodies provided by a co-administered inactivated influenza vaccine. A GLP toxicity study demonstrated that this Universal Flu vaccine candidate is well-tolerated.
+Under a 2008 agreement Novartis Vaccines and Diagnostics is providing Dynavax with influenza vaccine for both clinical trial use and potential vaccine sales. Novartis has an exclusive option to negotiate a Joint Development and Commercialization agreement with Dynavax pending proof-of-concept data.
+About Dynavax
+Dynavax Technologies Corporation, a clinical-stage biopharmaceutical company, discovers and develops novel products to prevent and treat infectious diseases. The Company's lead product candidate is HEPLISAVTM, an investigational adult hepatitis B vaccine designed to enhance protection more rapidly and with fewer doses than current licensed vaccines. For more information visit www.dynavax.com.
+Forward Looking Statements
+This press release contains "forward-looking statements" that are subject to a number of risks and uncertainties, including statements related to the anticipated timing and design of clinical trials of our universal flu vaccine candidate, the nature and availability of data from the clinical trials and the features of the vaccine. Actual results may differ materially from those set forth in this press release due to the risks and uncertainties inherent in our business, including whether results of completed studies can be replicated in human studies, difficulties or delays in initiation and completion of preclinical or clinical studies, the results of those studies and the impact of those results on the initiation and completion of subsequent studies and issues arising in the regulatory process; achieving our Novartis agreement objectives; our ability to obtain additional financing to support our operations; and other risks detailed in the "Risk Factors" section of our current periodic reports filed with the SEC. We undertake no obligation to revise or update information herein to reflect events or circumstances in the future, even if new information becomes available.
+# # #

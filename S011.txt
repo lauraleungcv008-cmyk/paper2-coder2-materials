@@ -1,0 +1,396 @@
+S011
+ENER1 INC
+2011-01-03
+
+=== MAIN DOCUMENT ===
+8-K
+
+1
+
+v207004_8k.htm
+
+UNITED
+STATES
+
+SECURITIES
+AND EXCHANGE COMMISSION
+
+WASHINGTON,
+D.C. 20549
+
+FORM
+8-K
+
+CURRENT
+REPORT
+
+Pursuant
+to Section 13 or 15(d) of the Securities Exchange Act of 1934
+
+Date
+of Report (Date of Earliest Event Reported):
+
+December
+31, 2010
+
+Ener1,
+Inc.
+
+__________________________________________
+
+(Exact
+name of registrant as specified in its charter)
+
+Florida
+
+001-34050
+
+59-2479377
+
+_____________________
+
+(State
+or other jurisdiction
+
+_____________
+
+(Commission
+
+______________
+
+(I.R.S.
+Employer
+
+of
+incorporation)
+
+File
+Number)
+
+Identification
+No.)
+
+1540
+Broadway, Suite 25C, New York,
+
+New
+York
+
+10036
+
+_________________________________
+
+(Address
+of principal executive offices)
+
+___________
+
+(Zip
+Code)
+
+Registrant’s
+telephone number, including area code:
+
+212
+920-3500
+
+Not
+Applicable
+
+______________________________________________
+
+Former
+name or former address, if changed since last report
+
+Check the appropriate box below if the
+Form 8-K filing is intended to simultaneously satisfy the filing obligation of
+the registrant under any of the following provisions:
+
+¨
+Written
+communications pursuant to Rule 425 under the Securities Act (17 CFR
+230.425)
+
+¨
+Soliciting
+material pursuant to Rule 14a-12 under the Exchange Act (17 CFR
+240.14a-12)
+
+¨
+Pre-commencement
+communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR
+240.14d-2(b))
+
+¨
+Pre-commencement
+communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR
+240.13e-4(c))
+
+Item
+1.01 Entry into a Material Definitive Agreement.
+
+On
+December 31, 2010, Ener1, Inc. (the “Company”) completed a transaction with
+funds managed by Goldman Sachs Asset Management, L.P. and certain other
+investors (collectively, the “Investors”), pursuant to a Securities Purchase
+Agreement (the “Purchase Agreement”) under which the Company sold to the
+Investors an aggregate of $25,000,000 of senior unsecured notes (the “Notes”),
+339,783 shares of the Company’s common stock (the “Common Stock”) and warrants
+exercisable for 1,019,353 shares of common stock (the “Warrants”), for the
+aggregate consideration of $25,000,000. The Notes were issued pursuant to
+a private placement under Section 4(2) of the Securities Act of 1933, as
+amended.
+
+Each Note
+will accrue interest at a rate of 8.25% per annum, and will amortize at a rate
+of one-tenth of its face amount on a quarterly basis, with the first
+amortization payment due on April 1, 2011. An amount equal to the first
+two amortization payments will be deposited into a blocked account to secure
+such amortization payments. Each Note may, at the Company’s election, be
+repaid in cash or Common Stock, or any combination thereof, provided that stock
+payments will be valued at 91.75% of the then current market price of the Common
+Stock, and provided further that the Company must meet certain equity conditions
+before it is permitted to pay the Notes in Common Stock, including having an
+effective registration statement covering the resale of the Common Stock to be
+issued as payment of the Note. Upon the effectiveness of such registration
+statement (as further described below), any funds remaining in the blocked
+account will be released to the Company. If an amortization payment
+consists of more than 50% cash, the amount in excess of 50% will be paid
+together with a premium of 15% of such amount. The Notes are subject to
+customary covenants, including covenants pertaining to cash maintenance and
+certain restrictions on the repayment of indebtedness. The Notes mature on
+July 1, 2013; however, the Investors may accelerate all amounts due under the
+Notes upon an event of default, change of control or certain other major
+corporate transactions.
+
+The
+Warrants have a term of five years, an exercise price of $4.68 per share,
+customary anti-dilution adjustments, and are redeemable at the option of the
+holder if a fundamental change (as defined in the Warrants) occurs. The
+Common Stock and the Warrants are being issued pursuant to an existing shelf
+registration statement.
+
+The
+Company will be required to register for resale the maximum number of shares of
+Common Stock that it is able to issue in repayment of the Notes pursuant to a
+registration rights agreement (the “Registration Rights Agreement”). Under
+the Registration Rights Agreement, the Company is required to file a
+registration statement covering the resale of the maximum number of shares of
+Common Stock that it is able to issue in repayment of the Notes within 60
+business days after the closing, and to have such registration statement
+declared effective by the SEC within 90 days after the closing (120 days if such
+registration statement is subject to a full review by the SEC). If the
+Company does not meet these deadlines, the Company may have to pay the
+liquidated damages specified in the Registration Rights Agreement. The
+above description of the Securities Purchase Agreement, the Notes, the Warrants
+and the Registration Rights Agreement, and the transactions contemplated
+thereby, is not intended to be complete and is qualified in its entirety by the
+full text of such documents, all of which are attached as exhibits to this
+filing and are incorporated herein by reference.
+
+Item
+7.01 Regulation FD Disclosure.
+
+On
+January 3, 2011, the Company issued a press release entitled “ENER1
+Completes $25-Million Capital Raise
+.”
+The press release is
+attached hereto as Exhibit 99.1 and incorporated by reference
+herein.
+
+This
+information is furnished pursuant to Item 7.01 of Form 8-K and shall not be
+deemed to be “filed” for the purposes of Section 18 of the Securities Exchange
+Act of 1934, as amended, or otherwise subject to liability under that section,
+nor shall it be deemed incorporated by reference into any filing under the
+Securities Act of 1933, as amended, except as shall be expressly set forth by
+specific reference in such filing. By filing this report on Form 8-K and
+furnishing this information, the Company makes no admission as to the
+materiality of any information in this report that is required to be disclosed
+solely by reason of Regulation FD.
+
+Item
+9.01 Financial Statements and Exhibits.
+
+Exhibit
+1.1 Securities Purchase Agreement, dated as of December 31, 2010, by and between
+Ener1 and the investors party thereto.
+
+Exhibit
+1.2 Form of Note.
+
+Exhibit
+1.3 Form of Warrant.
+
+Exhibit
+1.4 Registration Rights Agreement, dated as of December 31, 2010, by and between
+Ener1 and the investors party thereto.
+
+Exhibit
+99.1 Press release dated January 3, 2011.
+
+SIGNATURES
+
+Pursuant
+to the requirements of the Securities Exchange Act of 1934, the registrant has
+duly caused this report to be signed on its behalf by the undersigned hereunto
+duly authorized.
+
+Ener1,
+Inc.
+
+January
+3, 2011
+
+By:
+
+/s/
+Charles Gassenheimer
+
+Name:
+Charles Gassenheimer
+
+Title:
+Chief Executive Officer
+
+Exhibit Index
+
+Exhibit No.
+
+Description
+
+1.1
+
+Securities
+Purchase Agreement, dated as of December 31, 2010, by and between Ener1
+and the investors party thereto.
+
+1.2
+
+Form
+of Note.
+
+1.3
+
+Form
+of Warrant.
+
+1.4
+
+Registration
+Rights Agreement, dated as of December 31, 2010, by and between Ener1 and
+the investors party thereto.
+
+99.1
+
+Press
+Release dated January 3,
+2011.
+
+=== EXHIBIT 99 (1) ===
+EX-99.1
+6
+v207004_ex99-1.htm
+Media
+Contact:
+Investor
+Relations Contact:
+Brian
+Sinderson
+Aimee
+Gordon
+Ener1,
+Inc.
+Ener1,
+Inc.
+Phone:
+212.920.3500 X117
+Phone:
+212.920.3500 X106
+Email:
+brian.sinderson@ener1.com
+Email:
+agordon@ener1.com
+FOR IMMEDIATE
+RELEASE
+ENER1
+Completes $25-Million Capital Raise
+NEW YORK
+(January 3, 2011) – ENER1, Inc. (NASDAQ: HEV), a leading manufacturer of
+lithium-ion energy storage systems for transportation, utility grid and
+industrial electronics applications, today announced the sale of $25 million of
+senior unsecured notes, together with shares of common stock and warrants, to
+certain investors, led by funds managed by Goldman Sachs Asset Management,
+L.P.
+INSERT
+LOGO
+Along
+with funds from an existing grant from the U.S. Department of Energy under the
+American Recovery and Reinvestment Act, Ener1 will use the proceeds from the
+sale primarily to continue building out production capacity in the U.S. and for
+working capital to support existing projects with customers in the grid energy
+storage and transportation sectors. In addition to its growing relationships
+with car makers THINK and Volvo, Ener1 has made substantial progress with U.S.
+and international customers in the heavy-duty transportation market, a key
+company focus for 2011 and beyond.
+“Ener1 is
+strategically scaling its global manufacturing capabilities to meet the demand
+for our recently announced customer programs, including a $40-million utility
+supply agreement with the Russian Federal Grid Company,” said Chairman and CEO
+Charles Gassenheimer. “We continue to see strong interest for our Li-ion
+battery systems solutions for customers across all three of our product
+verticals.
+“The
+progress that was made in 2010 lays an excellent foundation for further growth
+and expansion. Access to the capital markets through transactions like this is
+critical to our continued success. We greatly appreciate the continued support
+from these investors.”
+The notes
+are payable in 10 equal quarterly installments, with a coupon of 8.25 percent.
+The first installment is due on July 1, 2011. Payments on the
+notes are structured in the same way as they were for the notes sold in
+September 2010. Both these notes and the earlier ones provide Ener1
+the option of paying principal and interest entirely in cash, in stock (subject
+to satisfying certain conditions), or a combination of cash and
+stock. Ener1 has elected to make the first quarterly installment
+payment on the September notes in cash.
+- more
+-
+About
+Ener1, Inc.
+Ener1,
+Inc. is a publicly traded (NASDAQ:HEV) energy technology company that develops
+compact, lithium-ion-powered battery solutions for the transportation, utility
+grid storage and consumer markets. Headquartered in New York City,
+the company has more than 700 employees with manufacturing locations in the
+United States and Korea. Ener1 also develops commercial fuel cell
+products, nanotechnology-based materials and manufacturing
+processes. In collaboration with strategic partner and electric
+vehicle manufacturer THINK, Ener1 also manufactures electric vehicle drive train
+products.
+This
+press release does not constitute an offer to sell or a solicitation of an offer
+to buy common stock, notes or any other securities, nor shall there be any sale
+of such securities in any state or jurisdiction in which such offer,
+solicitation, or sale would be unlawful prior to registration or qualification
+under the securities laws of any such state or jurisdiction.
+# #
+#
+Safe
+Harbor Statement
+Certain
+statements made in this press release constitute forward-looking statements that
+are based on management's expectations, estimates, projections and assumptions.
+Words such as "expects," "anticipates," "plans," "believes," "scheduled,"
+"estimates" and variations of these words and similar expressions are intended
+to identify forward-looking statements. Forward-looking statements are made
+pursuant to the safe harbor provisions of the Private Securities Litigation
+Reform Act of 1995, as amended. These statements are not guarantees of future
+performance and involve certain risks and uncertainties, which are difficult to
+predict. Therefore, actual future results and trends may differ materially from
+what is forecast in forward-looking statements due to a variety of factors. All
+forward-looking statements speak only as of the date of this press release and
+the company does not undertake any obligation to update or publicly release any
+revisions to forward-looking statements to reflect events, circumstances or
+changes in expectations after the date of this press release.

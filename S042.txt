@@ -1,0 +1,490 @@
+S042
+LifeMD, Inc.
+2022-01-12
+
+=== MAIN DOCUMENT ===
+0000948320
+
+false
+
+0000948320
+
+2022-01-11
+
+2022-01-11
+
+0000948320
+
+LFMD:CommonStockParValue0.01PerShareMember
+
+2022-01-11
+
+2022-01-11
+
+0000948320
+
+LFMD:SeriesCumulativePerpetualPreferredStockParValue0.0001PerShareMember
+
+2022-01-11
+
+2022-01-11
+
+iso4217:USD
+
+xbrli:shares
+
+iso4217:USD
+
+xbrli:shares
+
+UNITED
+STATES
+
+SECURITIES
+AND EXCHANGE COMMISSION
+
+Washington,
+D.C. 20549
+
+FORM
+
+8-K
+
+CURRENT
+REPORT
+
+Pursuant
+to Section 13 or 15(d) of the Securities and Exchange Act of 1934
+
+Date
+of Report (Date of earliest event reported):
+January 11, 2022
+
+LIFEMD,
+INC.
+
+(Exact
+name of Registrant as specified in its charter)
+
+Delaware
+
+001-39785
+
+76-0238453
+
+(State
+or other jurisdiction
+
+of
+incorporation)
+
+(Commission
+
+File
+Number)
+
+(IRS
+Employer
+
+Identification
+No.)
+
+800
+Third Avenue
+,
+Suite 2800
+
+New
+York
+,
+NY
+
+10022
+
+(Address
+of principal executive offices, including zip code)
+
+(866)
+
+351-5907
+
+(Registrant’s
+telephone number, including area code)
+
+Check
+the appropriate box below if the 8-K filing is intended to simultaneously satisfy the filing obligations of the registrant under any
+of the following provisions:
+
+☐
+
+Written communication
+pursuant to Rule 425 under the Securities Act (17 CFR 230.425)
+
+☐
+
+Soliciting material pursuant
+to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)
+
+☐
+
+Pre-commencement communications
+pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))
+
+☐
+
+Pre-commencement communications
+pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)).
+
+Securities
+registered pursuant to Section 12(b) of the Act:
+
+Title
+of each class
+
+Trading
+Symbol(s)
+
+Name
+of each exchange on which registered
+
+Common Stock, par value
+$0.01 per share
+
+LFMD
+
+The Nasdaq Global Market
+
+Series A Cumulative Perpetual
+Preferred Stock, par value $0.0001 per share
+
+LFMDP
+
+The Nasdaq Global Market
+
+Indicate
+by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (17 CFR §230.405)
+or Rule 12b-2 of the Securities Exchange Act of 1934 (17 CFR §240.12b-2).
+
+Emerging
+growth company
+☐
+
+If
+an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying
+with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐
+
+Item
+1.01 Entry into a Material Definitive Agreement
+
+On
+January 11, 2022, LifeMD, Inc., a Delaware corporation (the “Company”), entered into a Stock Purchase Agreement (the “Purchase
+Agreement”), by and among the Company, Cleared Technologies, PBC, a Delaware public benefit corporation (“Cleared”)
+and the stockholders of Cleared identified in the Purchase Agreement (the “Sellers”).
+
+Pursuant
+to the Purchase Agreement, the Company agreed to acquire all of the issued and outstanding equity securities of Cleared (the “Acquisition”)
+in exchange for (i) a payment equal to $460,000 to be paid at the closing of the Acquisition, (ii) a payment equal to $1,730,000 to be
+paid on or before the one year anniversary of the closing of the Acquisition, and (iii) a payment equal to $1,730,000 to be paid on or
+before the two year anniversary following the closing of the Acquisition (all payments, the “Acquisition Consideration”).
+In addition, pursuant to the Purchase Agreement, the Company agreed to pay to the Sellers certain “earn-out” payments, contingent
+upon the achievement of certain milestones through December 31, 2025 if and when Cleared produces specified amounts of revenue (the “Earn
+Out Consideration”). The maximum amount of Earn Out Consideration that Cleared can earn under the Purchase Agreement is $72,800,000
+upon producing $150,000,000 of revenue within a trailing period of twelve consecutive months. The Acquisition Consideration and Earn
+Out Consideration is payable, as determined by the Company in its sole discretion, by (i) cash, (ii) common stock of the Company based
+upon the volume weighted average price of the common stock of the Company on the Nasdaq Capital Market (or another stock exchange, if
+the common stock of the Company is no longer listed on the Nasdaq Capital Market) for the 20 trading days immediately preceding the fifth
+day before the date of payment, or (iii) any combination of cash and common stock of the Company (valued in accordance with (ii) above).
+
+Cleared
+is a privately held, telehealth company that provides personalized treatments for allergy, asthma, and immunology to patients across
+the United States. Cleared is based in New York City, New York.
+
+The
+Purchase Agreement contains customary representations, warranties and covenants by each of the parties, and contains indemnification
+provisions under which the parties have agreed, subject to certain limitations, to indemnify each other against certain liabilities.
+On the closing date of the Acquisition, the Company will deposit a portion of the Acquisition Consideration with an escrow agent to be
+held in escrow. The escrow amount may be used to account for indemnification claims and any post-closing adjustment of the Acquisition
+Consideration.
+
+The
+closing of the Acquisition is subject to customary conditions, including, among others, (i) the absence of any governmental order that
+restrains, prevents or materially alters the transactions contemplated by the Purchase Agreement, (ii) the accuracy of the parties’
+representations and warranties contained in the Purchase Agreement (subject to certain qualifications), (iii) the parties’ material
+compliance with the covenants and agreements in the Purchase Agreement, and (iv) the absence of a material adverse effect on the Company
+or Cleared. The Company expects the Acquisition to close in the first quarter of 2022.
+
+The
+Purchase Agreement also contains customary pre-closing covenants, including the obligation of Cleared to conduct its business in all
+material respects in the ordinary course and to refrain from taking certain specified actions without the consent of the Company.
+
+The
+Purchase Agreement is terminable at any time prior to closing by mutual consent of the parties and in the following limited circumstances:
+(i) by the Company if there is an uncured (within 10 days of written notice) breach by Sellers that would result in the failure of a
+closing condition; (ii) by Sellers if there is an uncured (within 10 days of written notice) material breach by the Company that would
+result in the failure of a closing condition; (iii) by the Company, if the Sellers or Cleared have not satisfied their respective closing
+conditions as of January 31, 2022 or if satisfaction of such a condition becomes impossible and the Company has not waived such condition
+on or before such date; or (iv) by Sellers, if the Company has not satisfied its closing conditions as of January 31, 2022 or if satisfaction
+of such a condition becomes impossible and Sellers or Cleared has not waived such condition on or before such date.
+
+The
+foregoing description of the Purchase Agreement and the transactions contemplated therein does not purport to be complete and is qualified
+in its entirety by reference to the complete text of the Purchase Agreement, which is filed as Exhibit 2.1 to this Current Report on
+Form 8-K and incorporated herein by reference.
+
+Item
+3.02 Unregistered Sales of Equity Securities
+
+The
+information provided in response to Item 1.01 of this Current Report on Form 8-K is incorporated by reference into this Item 3.02.
+
+The
+Company may issue shares of its common stock in lieu of cash as the Acquisition Consideration and Earn Out Consideration, if applicable,
+to persons who are “accredited investors” as defined in Rule 501 of Regulation D promulgated under the Securities Act of
+1933, as amended (the “Securities Act”). The issuance of shares of common stock in lieu of cash as the Acquisition Consideration
+and Earn Out Consideration in the Acquisition will be made in reliance on the exemption from registration afforded under Section 4(a)(2)
+of the Securities Act and/or Rule 506 of Regulation D under the Securities Act.
+
+Item
+7.01 Regulation FD Disclosure
+.
+
+On
+January 11, 2022, the Company issued a press release announcing its entry into the Purchase Agreement. A copy of the Company’s
+press release is attached hereto as Exhibit 99.1 and is incorporated by reference herein.
+
+The
+Company does not intend for this Item 7.01, Exhibit 99.1 to be treated as “filed” for purposes of the Securities Exchange
+Act of 1934, as amended, or incorporated by reference into its filings under the Securities Act of 1933, as amended.
+
+Cautionary
+Statements Regarding Forward-Looking Information
+
+Certain
+statements contained in this report that are not statements of historical fact constitute forward-looking statements within the meaning
+of the Private Securities Litigation Reform Act of 1995. Such statements include, but are not limited to, certain plans, expectations,
+goals, projections and benefits relating to the Acquisition, which are subject to numerous assumptions, risks and uncertainties. Words
+such as ‘‘believes,’’ ‘‘anticipates,’’ “likely,” “expected,”
+“estimated,” ‘‘intends’’ and other similar expressions are intended to identify forward-looking statements
+but are not the exclusive means of identifying such statements. Please refer to the Company’s Report on Form 10-K for the year
+ended December 31, 2020, as well as its other filings with the SEC, for a more detailed discussion of risks, uncertainties and factors
+that could cause actual results to differ from those discussed in the forward-looking statements.
+
+Forward-looking
+statements are not historical facts but instead express only management’s beliefs regarding future results or events, many of which,
+by their nature, are inherently uncertain and outside of the management’s control. It is possible that actual results and outcomes
+will differ, possibly materially, from the anticipated results or outcomes indicated in these forward-looking statements. In addition
+to factors previously disclosed in reports filed by the Company with the SEC, risks and uncertainties for the Company include, but are
+not limited to, the failure to satisfy conditions to completion of the Acquisition, including receipt of required regulatory and other
+approvals and the failure of the Acquisition to close for any other reason. All forward-looking statements included in this filing are
+made as of the date hereof and are based on information available at the time of the filing. Except as required by law, the Company does
+not assume any obligation to update any forward-looking statement.
+
+Item
+9.01 Financial Statements and Exhibits.
+
+(d)
+Exhibits
+
+Exhibit
+
+No.
+
+Description
+
+2.1*
+
+Stock Purchase Agreement, dated as of January 11, 2022
+
+99.1
+
+Press Release, dated January 12, 2022
+
+104
+
+Cover Page Interactive Data File (embedded within the Inline XBRL document)
+
+*Schedules
+and exhibits to the Stock Purchase Agreement have been omitted. A copy of any omitted schedule or exhibit will be furnished supplementally
+to the SEC upon its request.
+
+SIGNATURES
+
+Pursuant
+to the requirements of the Securities Exchange Act of 1934, the Registrant has duly caused this report to be signed on its behalf by
+the undersigned hereunto duly authorized.
+
+LIFEMD, INC.
+
+Dated:
+
+January 12, 2022
+
+By:
+
+/s/
+Eric Yecies
+
+Eric Yecies
+
+General Counsel and Chief Compliance Officer
+
+=== EXHIBIT 99 (1) ===
+EX-99.1
+3
+ex99-1.htm
+Exhibit
+99.1
+FOR
+IMMEDIATE RELEASE
+January
+12, 2022
+Contact:
+Eric
+Herman
+eherman@kivvit.com
+LifeMD
+Expands Patient Offerings by Acquiring
+Leading
+Allergy Telehealth Platform
+Acquisition
+of Cleared Further Diversifies LifeMD’s Telehealth Offerings to Encompass
+Allergy,
+Asthma, and Immunology
+Acquisition
+Expected to Synergize with LifeMD Virtual Primary Care Platform
+Acquisition
+Expected to Contribute to Growth and Value for LifeMD Shareholders
+NEW
+YORK, January 12,
+2022 — LifeMD, Inc. (NASDAQ: LFMD), a leading direct-to-patient telehealth company, today announced it has acquired
+Cleared, a rapidly growing nationwide allergy telehealth platform.
+Cleared
+(www.getcleared.com) is a telehealth brand that provides personalized treatments for allergy, asthma, and immunology. Its offerings include
+in-home tests for both environmental and food allergies, prescriptions for allergies and asthma, and FDA-approved immunotherapies for
+treating chronic allergies. It boasts a network of medical professionals and providers in all 50 states, a growing pipeline of pharmaceutical
+partners, and treatments and tests that cost up to 50 percent less than the brand-name competition. The offerings include free consultations
+and ongoing care from U.S.-licensed allergists and nurses.
+“This
+acquisition represents a major step forward for LifeMD’s mission of redefining and elevating American healthcare. Cleared is a
+transformational addition to our growing portfolio of telehealth capabilities and moves us beyond treating lifestyle conditions into
+chronic conditions with large addressable market demand,” said LifeMD Chairman and CEO Justin Schreiber. “Cleared is at a
+stage of rapid growth. We’re excited to work with their talented team to continue advancing the way Americans with allergies and
+respiratory conditions receive treatment.”
+More
+than 75 million Americans, or 1 in 3 adults, suffer from allergies or asthma. In the U.S. alone, patients make approximately 24 million
+visits to a doctor for allergies or asthma each year, spending $11 billion on allergy and asthma medications and about $2.5 billion on
+visits to allergists.
+Cleared
+has strategic partnerships with several biotech companies that have proprietary, FDA-approved medications and in-home diagnostics that
+are best-in-class for asthma and allergies. These partnerships allow Cleared to offer patients lower-priced allergy treatments by leveraging
+the efficiencies of a vertically integrated supply chain. Its direct, “B2B” relationships with pharmaceutical companies give
+Cleared direct access to new treatments, including home-testing and disease modifying medicines.
+The
+acquisition marks the latest stage in LifeMD’s journey. It follows a year in which LifeMD served record numbers of patients and
+customers, hit record volumes in telemedicine orders, added highly respected experts to its Board of Directors, and is launching its
+own primary care platform. Cleared, for its part, has quickly become a “one-stop shop” for allergy, asthma, and immunology.
+With its easy online process and roster of board-certified and licensed allergists and immunologists, Cleared is on a path to becoming
+the largest allergy-treatment network in the country.
+“This
+highly synergistic acquisition marries LifeMD’s robust telehealth and marketing infrastructure with Cleared’s bold vision
+of providing bespoke medical treatment to patients with allergies and immunological conditions,” said LifeMD President Alex Mironov.
+“The vertical integration between cutting edge at-home diagnostics, virtual allergist/immunologist visits, FDA-approved medications,
+and immunotherapies has created a first-in-class destination for end-to-end allergy treatment. We expect this acquisition will accelerate
+growth and enhance value for LifeMD shareholders.”
+“I
+am thrilled to be pairing up with LifeMD, a company that has quickly become a leader in telehealth,” said Cleared co-founder and
+CEO Ryan Rockefeller. “Both LifeMD and Cleared share the same values of helping patients and transforming healthcare to be patient-centric,
+transparent, affordable and convenient. I look forward to working with LifeMD to continue developing a robust ecosystem of treatments
+and medical support.”
+In
+addition to accelerating LifeMD’s revenue growth, the acquisition of Cleared is expected to be accretive to LifeMD’s Adjusted
+EBITDA in 2022.
+Compelling
+Strategic Benefits
+●LifeMD’s
+technology infrastructure and marketing expertise expected to catalyze Cleared growth:
+LifeMD brings commercial, medical, regulatory and technology infrastructure and expertise,
+helping to rapidly accelerate Cleared’s growth in the $13.5 billion U.S. allergy market.
+●Cleared’s
+offering is synergistic with LifeMD’s current portfolio: Cleared will bring to
+LifeMD a portfolio of personalized treatments and diagnostics that is highly relevant to
+LifeMD’s current patient population and impending virtual primary care patients. LifeMD
+expects this transaction to serve as a framework for future partnerships and/or acquisitions
+in the traditional healthcare product world.
+●Accelerates
+LifeMD’s Revenue and Adjusted EBITDA Growth: Cleared was launched in 2019 and addresses
+significant addressable markets in allergy and other immunologic conditions. In addition
+to accelerating LifeMD’s revenue growth, the acquisition of Cleared is expected to
+be neutral to accretive to LifeMD’s Adjusted EBITDA in 2022 and significantly accretive
+thereafter.
+Transaction
+Terms
+Under
+the terms of the agreement, LifeMD will acquire all outstanding shares of Cleared at closing in exchange for a $460,000 upfront cash
+payment, and non-contingent milestone payments for total of $3.46 million ($1.73 million each on or before first and second anniversaries
+following the Closing Date). LifeMD will purchase a convertible note from a strategic pharmaceutical investor for $507,000. LifeMD also
+agreed to a performance-based earnout based on Cleared’s future net sales, payable in cash or shares at LifeMD’s discretion.
+The acquisition is subject to customary closing conditions, including applicable regulatory approvals and is expected to close in the
+first quarter of 2022.
+About
+LifeMD
+LifeMD,
+Inc. is a rapidly growing direct-to-patient telehealth company that offers cash-pay virtual medical care across all 50 states. LifeMD’s
+telemedicine platform enables virtual access to affordable and convenient medical treatment from licensed providers and, when appropriate,
+prescription medications and over-the-counter products delivered directly to the patient’s home. To learn more, go to LifeMD.com.
+About
+Cleared
+Cleared
+is a direct-to-consumer telehealth destination that provides end-to-end personalized care for allergy, asthma and immunology. Cleared’s
+strategic partnerships and ever-expanding network of US-licensed Allergists & Immunologists provide patients with fairly priced prescription
+allergy medications and immunotherapies via its telehealth clinic. For additional information on the Company, please visit its website
+at http://www.getcleared.com The information on its website does not, however, form a part of this press release.
+Cautionary
+Note Regarding Forward Looking Statements
+This
+news release includes forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended; Section
+21E of the Securities Exchange Act of 1934, as amended; and the safe harbor provision of the U.S. Private Securities Litigation Reform
+Act of 1995. Forward-looking statements contained in this news release may be identified by the use of words such as: “believe,”
+“expect,” “anticipate,” “project,” “should,” “plan,” “will,”
+“may,” “intend,” “estimate,” predict,” “continue,” and “potential,”
+or, in each case, their negative or other variations or comparable terminology referencing future periods. Examples of forward-looking
+statements include, but are not limited to, statements regarding our financial outlook and guidance, short and long-term business performance
+and operations, future revenues and earnings, regulatory developments, legal events or outcomes, ability to comply with complex and evolving
+regulations, market conditions and trends, new or expanded products and offerings, growth strategies, underlying assumptions, and the
+effects of any of the foregoing on our future results of operations or financial condition.
+Forward-looking
+statements are not historical facts and are not assurances of future performance. Rather, these statements are based on our current expectations,
+beliefs, and assumptions regarding future plans and strategies, projections, anticipated and unanticipated events and trends, the economy,
+and other future conditions, including the impact of any of the aforementioned on our future business. As forward-looking statements
+relate to the future, they are subject to inherent risk, uncertainties, and changes in circumstances and assumptions that are difficult
+to predict, including some of which are out of our control. Consequently, our actual results, performance, and financial condition may
+differ materially from those indicated in the forward-looking statements. These risks and uncertainties include, but are not limited
+to, “Risk Factors” identified in our filings with the Securities and Exchange Commission, including, but not limited to,
+our most recently filed Annual Report on Form 10-K, Quarterly Reports on Form 10-Q, and any amendments thereto. Even if our actual results,
+performance, or financial condition are consistent with forward-looking statements contained in such filings, they may not be indicative
+of our actual results, performance, or financial condition in subsequent periods.
+Any
+forward-looking statement made in the news release is based on information currently available to us as of the date on which this release
+is made. We undertake no obligation to update or revise any forward-looking statement, whether as a result of new information, future
+events, or otherwise, except as may be required under applicable law or regulation.
+Company
+Contact
+LifeMD,
+Inc.
+Marc
+Benathen, CFO
+Email
+Contact
+Investor
+Relations Contact
+Ashley
+Robinson
+LifeSci
+Advisors, LLC
+arr@lifesciadvisors.com
+Media
+Contact
+Eric
+Herman
+Kivvit
+eherman@kivvit.com

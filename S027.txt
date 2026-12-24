@@ -1,0 +1,944 @@
+S027
+RTI INTERNATIONAL METALS INC
+2012-01-10
+
+=== MAIN DOCUMENT ===
+8-K
+
+1
+
+d280252d8k.htm
+
+FORM 8-K
+
+UNITED STATES
+
+SECURITIES AND EXCHANGE COMMISSION
+
+Washington, D.C. 20549
+
+FORM 8-K
+
+CURRENT REPORT
+
+PURSUANT TO SECTION 13 OR 15(d) OF THE
+
+SECURITIES EXCHANGE ACT OF 1934
+
+Date of Report: January 10, 2012 (Date of earliest event reported)
+
+RTI International Metals, Inc.
+
+(Exact Name of Registrant as Specified in Its Charter)
+
+Ohio
+
+001-14437
+
+52-2115953
+
+(State or Other Jurisdiction
+
+of Incorporation)
+
+(Commission
+
+File Number)
+
+(IRS Employer
+
+Identification No.)
+
+Westpointe Corporate Center One, 5
+th
+Floor
+
+1550 Coraopolis Heights Road
+
+Pittsburgh, Pennsylvania
+
+15108-2973
+
+(Address of Principal Executive Offices)
+
+(Zip Code)
+
+(412) 893-0026
+
+(Registrants Telephone Number, Including Area Code)
+
+(Former Name
+or Former Address, if Changed Since Last Report)
+
+Check the
+appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:
+
+¨
+
+Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)
+
+¨
+
+Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)
+
+¨
+
+Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))
+
+¨
+
+Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))
+
+Item 2.02 Results of Operations and Financial Condition.
+
+On January 10, 2012, RTI International Metals, Inc. (the Company) issued a press release announcing that it had executed
+a Stock Purchase Agreement to acquire Remmele Engineering, Inc. and REI Medical, Inc., through the stock acquisition of their parent entity REI Delaware Holding, Inc. (collectively, Remmele). In connection with this announcement, the
+Company scheduled a conference call for investors and has posted related presentation materials on the Companys website at www.rtiintl.com under Investor Relations. The Companys presentation includes an update on certain
+non-public financial information for 2011. A copy of the presentation is furnished as Exhibit 99.1 to this Report.
+
+The
+information in this Current Report on Form 8-K, including Exhibit 99.1, is furnished pursuant to Item 2.02 and shall not be deemed filed for purposes of Section 18 of the Securities Exchange Act of 1934, as amended, or
+otherwise subject to the liabilities of that Section, nor shall it be deemed incorporated by reference in any filing under the Securities Act of 1933, as amended, except as shall be expressly set forth by specific reference in such filing.
+
+Item 7.01 Regulation FD Disclosure.
+
+On January 10, 2012, the Company issued a press release announcing that it had executed a Stock Purchase Agreement to acquire Remmele, a copy of which is furnished as Exhibit 99.2 hereto. In
+connection with this announcement, the Company scheduled a conference call for investors and has posted to its website related presentation materials that can be accessed through the Companys website at www.rtiintl.com under Investor
+Relations. A copy of the presentation is also being furnished as Exhibit 99.1 to this Report.
+
+The information in this
+Current Report on Form 8-K, including Exhibit 99.2, is furnished pursuant to Item 7.01 and shall not be deemed filed for purposes of Section 18 of the Securities Exchange Act of 1934, as amended, or otherwise subject to the
+liabilities of that Section, nor shall it be deemed incorporated by reference in any filing under the Securities Act of 1933, as amended, except as shall be expressly set forth by specific reference in such filing.
+
+Item 9.01 Financial Statements and Exhibits.
+
+(d) Exhibits. The following exhibits are being furnished pursuant to Item 601 of Regulation S-K and General Instruction B2 to this Form 8-K:
+
+Exhibit
+No.
+
+Description
+
+99.1
+
+Presentation to Investors dated January 10, 2012
+
+99.2
+
+Press release dated January 10, 2012
+
+SIGNATURE
+
+Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned thereunto duly authorized.
+
+RTI INTERNATIONAL METALS, INC.
+
+Date: January 10, 2012
+
+By:
+
+/s/ Chad Whalen
+
+Name:
+
+Chad Whalen
+
+Title:
+
+Vice President & General Counsel
+
+Exhibit Index
+
+Exhibit
+No.
+
+Description
+
+99.1
+
+Presentation to Investors dated January 10, 2012
+
+99.2
+
+Press release dated January 10, 2012
+
+=== EXHIBIT 99 (1) ===
+EX-99.1
+2
+d280252dex991.htm
+PRESENTATION TO INVESTORS DATED JANUARY 10, 2012
+Presentation to Investors dated January 10, 2012
+RTI
+International Metals to Acquire Remmele Engineering
+INVESTOR
+PRESENTATION
+JANUARY 10, 2012
+Exhibit 99.1
+Safe
+Harbor
+The
+information
+in
+this
+presentation,
+including
+accompanying
+oral
+comments,
+includes
+“forward-looking
+statements”
+within
+the
+meaning
+of
+the
+Private
+Securities
+Litigation
+Reform
+Act
+of
+1995,
+and
+is
+subject
+to
+the
+safe
+harbor
+created
+by
+that
+Act.
+These
+statements,
+which
+represent
+the
+Company’s
+expectations
+or
+beliefs
+concerning
+various
+future
+events,
+include
+statements
+concerning
+future
+revenues,
+EBITDA,
+synergies,
+strategy,
+earnings
+and
+liquidity
+associated
+with
+continued
+growth
+in
+various
+market
+segments,
+cost
+reductions
+expected
+from
+various
+initiatives,
+our
+contemplated
+acquisition
+and
+other
+events.
+Because
+such
+forward-looking
+statements
+involve
+risks
+and
+uncertainties,
+there
+are
+important
+factors
+that
+could
+cause
+actual
+results
+to
+differ
+materially
+from
+those
+expressed
+or
+implied
+by
+such
+forward-looking
+statements.
+These
+factors
+include,
+but
+are
+not
+limited
+to,
+the
+impact
+of
+global
+events
+on
+the
+commercial
+aerospace
+industry,
+ultimate
+titanium
+content
+per
+copy
+and
+actual
+aircraft
+build
+rates
+for
+new
+commercial
+and
+military
+aircraft
+programs,
+global
+economic
+conditions,
+the
+competitive
+nature
+of
+the
+markets
+for
+specialty
+metals,
+availability
+and
+pricing
+of
+raw
+materials,
+the
+successful
+completion
+of
+our
+capital
+expansion
+projects,
+the
+ability
+to
+successfully
+acquire
+and
+integrate
+Remmele
+Engineering
+and
+other
+acquisitions;
+and
+other
+risks
+and
+uncertainties
+included
+in
+the
+Company’s
+filings
+with
+the
+Securities
+and
+Exchange
+Commission.
+Actual
+results
+can
+differ
+materially
+from
+those
+forecasted
+or
+expected.
+For
+additional
+information
+about
+factors
+that
+could
+cause
+actual
+results
+to
+differ
+materially
+from
+those
+described
+in
+the
+forward-looking
+statements,
+please
+see
+the
+documents
+that
+the
+Company
+has
+filed
+or
+furnished
+with
+the
+Securities
+Exchange
+Commission,
+including
+its
+quarterly
+reports
+on
+Form
+10-Q,
+its
+most
+recent
+annual
+report
+on
+Form
+10-K,
+its
+current
+reports
+on
+Form
+8-K
+and
+its
+proxy
+statement.
+All
+subsequent
+forward-looking
+statements
+attributable
+to
+RTI
+or
+any
+person
+acting
+on
+its
+behalf
+are
+expressly
+qualified
+in
+their
+entirety
+by
+the
+cautionary
+statements
+contained
+or
+referred
+to
+in
+this
+section.
+RTI
+is
+not
+under
+any
+obligation
+to,
+and
+expressly
+disclaims
+any
+obligation
+to,
+update
+or
+alter
+any
+forward-looking
+statements
+whether
+as
+a
+result
+of
+such
+changes,
+new
+information,
+subsequent
+events
+or
+otherwise.
+2
+Agenda
+Key Transaction Terms
+Remmele Engineering Overview
+Strategic & Financial Rationale
+Full Year 2011 Update
+Combined Company Benefits
+Q&A
+3
+Key
+Transaction Terms
+4
+RTI is acquiring Remmele Engineering, a privately held company, in a transaction
+currently valued at $182.5 million, with approximately $164.5 million in
+cash and the
+assumption of $18.0 million in debt
+Purchase price is approximately ~8.3x 2011 EBITDA
+Purchase price is approximately ~7.4x 2012 EBITDA*
+The transaction will be financed from existing cash reserves
+If the transaction would have closed December 31, 2011, RTI’s cash, cash
+equivalents
+and highly liquid investments would have totaled approximately
+$165 million
+Expected to be immediately accretive to RTI’s EPS, before
+the inclusion of the benefit
+from the anticipated cost or revenue synergies
+Remmele Engineering’s key senior leadership will remain with and
+continue to lead the
+organization
+Transaction currently expected to close during 1Q 2012, subject to customary
+closing
+conditions, including receipt of applicable regulatory
+approvals
+*2012 EBITDA RTI management estimate
+STRUCTURE
+FINANCING
+FINANCIAL BENEFITS
+LEADERSHIP
+CONDITIONS/TIMING
+Remmele Engineering Overview
+Attractive financial profile with strong margins
+o
+2011 Sales -
+$125.9 million*
+•
+Aerospace & Defense ($74.9 million)
+•
+Medical ($51.0 million)
+Long-term, blue-chip, customer relationships
+Well established contract manufacturer for medical device makers
+Highly experienced management team with significant bench strength
+Opportunity
+for
+strategic
+capital
+investments
+to
+increase
+growth
+potential
+*Estimated, Unaudited
+5
+2011 A&D Sales by End Market
+2011 Medical Sales by End Market
+Well-respected manufacturer of machined products serving the aerospace &
+defense and medical device segments
+Minimally
+Invasive
+Surgery
+47%
+Spine
+22%
+Vascular
+6%
+Urology
+11%
+Other
+5%
+Drug
+Infusion
+9%
+Military
+15%
+Radar
+29%
+Space
+7%
+Comm'l
+Aero
+49%
+Strategic & Financial Rationale Overview
+6
+•
+Accelerates RTI’s downstream strategy in the aerospace and defense
+sector
+•
+Enhances ability to adapt to future needs of customers
+•
+Provides entry into attractive new end markets
+•
+Transforms profile of Fabrication Segment
+Acquisition is consistent with the objectives RTI has set out when capital raising
+–
+to be in a position to take advantage of growth opportunities
+Accelerates RTI’s downstream strategy in the
+aerospace and defense sector
+Expands RTI’s precision machining and collaborative engineering
+capabilities
+in the A&D market
+o
+Remmele Engineering -
+$70 million current backlog, $200 million LTAs over seven years
+Highly respected supplier of finished engineered products to aerostructures, radar
+and space
+markets
+Improves scale and capabilities of manufacturing base, providing
+opportunities to bid
+on additional contracts
+Acquisition repositions RTI to adapt to evolving defense landscape
+A&D –
+Key growth drivers:
+o
+Increase in commercial air travel
+o
+Industry need to reduce operating / fuel costs through more efficient
+aircraft
+7
+RTI expects to leverage Remmele Engineering’s collaborative engineering
+processes
+and resources across the RTI enterprise, bringing tremendous
+benefits
+to its aerospace and defense customers
+Enhances ability to adapt to future needs of customers
+Remmele
+Engineering
+has
+long
+standing
+relationships
+with
+many
+of
+RTI’s
+key
+A&D
+customers,
+such as Boeing and Lockheed Martin; adding RTI’s manufacturing expertise and
+investment
+will help Remmele Engineering accelerate the combined
+opportunities to provide advanced
+solutions for these customers
+A&D customers increasingly looking for US-based partners that can provide
+a more complete
+offering of titanium products and services alongside
+best-in-class engineering design
+Remmele Engineering will provide
+RTI with an advanced manufacturing platform with a
+demonstrated record of
+collaborative engineering and customer partnering
+o
+Original Equipment Manufacturers (OEMs) increasingly depend on US-based
+contract manufacturers as a way to
+decrease manufacturing costs and improve
+production capabilities
+o
+Contract
+manufacturers
+are
+a
+cost
+effective
+solution
+for
+OEMs
+to
+manufacture
+products
+that
+require
+highly specialized capabilities or supplementary production capacity
+8
+Provides entry into attractive new end markets
+Remmele Engineering’s strong position in
+medical engineering and precision machining
+of titanium provides access to fast-growing
+medical device market
+Medical segment provides steady returns and
+real diversification
+Technical capabilities required for medical
+are different than those needed in A&D
+Remmele Engineering’s Top Medical Device
+sub-segments include:
+o
+Minimally invasive surgery
+o
+Spine
+o
+Urology
+9
+Medical device industry poised for growth at annual
+rate of ~6% from 2011-2016*
+Key drivers include:
+o
+Aging US population, number of physician visits,
+increasing rate of obesity
+o
+Greater need for cost-efficient solutions to address
+pressures faced by medical industry, specifically with
+regard to Medicare and Medicaid funding
+o
+New medical devices / new treatments
+o
+Regulatory considerations
+*
+Source: IBIS World
+24
+27
+23
+28
+35
+42
+48
+60
+65
+68
+71
+76
+82
+55
+-7%
+9%
+7%
+6%
+5%
+7%
+8%
+16%
+-14%
+25%
+22%
+13%
+19%
+11%
+0
+15
+30
+45
+60
+75
+90
+'03
+'04
+'05
+'06
+'07
+'08
+'09
+'10
+'11
+'12
+'13
+'14
+'15
+'16
+$, bn
+-20%
+-10%
+0%
+10%
+20%
+30%
+40%
+% Growth
+Revenue
+% Growth
+Medical Device (OEMs) Growth Trends
+(1)
+Transforms profile of Fabrication Segment
+Machining operations will fill out a capability need for RTI Fabrication
+Remmele Engineering’s fabrication capabilities include: precision machining,
+integrated assembly,
+program management and engineering support
+Remmele Engineering’s capabilities complement RTI’s current capabilities
+such as advance
+forming, precision production, hot forming, superplastic
+forming, and thermal-mechanical hot
+working
+Fabrication segment growth will increase opportunities and reduces cyclical
+volatility
+Improves sustainable operating profile
+10
+Fabrication
+31%
+Titanium
+Distribution
+Fabrication
+46%
+Titanium
+Distribution
+RTI Sales Today
+Pro-forma Sales
+Full
+Year 2011 Update
+11
+Estimated Mill Product Volume
+~14.6 million pounds
+2011 Net Sales
+$520-$535 million
+Cash and Liquid Securities at End of Year
+~$330 million
+Combined Company Benefits
+Enhances leadership position as an integrated, value-add titanium manufacturer
+in the A&D
+segment
+Transaction
+builds
+on
+RTI’s
+core
+strength
+in
+titanium
+manufacturing
+and
+is
+expected
+to
+enhance
+our
+engineering
+and
+precision
+machining
+capabilities
+o
+Combination will offer superior engineering support and capabilities
+o
+Medical engineering processes and expertise can be used to enhance what RTI does
+currently on the
+aerospace side
+Fulfills
+the
+demand
+from
+customers
+looking
+to
+identify
+strategic
+partners
+in
+the
+supply
+chain
+Strong cultural alignment: Both companies share a commitment to excellent customer
+service and
+best-in-class manufacturing
+Transaction expected to be immediately accretive and will leave ample liquidity to
+pursue further
+growth opportunities
+12
+Q&A
+13
+
+=== EXHIBIT 99 (2) ===
+EX-99.2
+3
+d280252dex992.htm
+PRESS RELEASE DATED JANUARY 10, 2012
+Press Release dated January 10, 2012
+Exhibit 99.2
+RTI INTERNATIONAL METALS TO ACQUIRE REMMELE ENGINEERING FOR $182.5 MILLION
+Transaction strengthens RTI’s downstream position as a leading provider of advanced titanium products and services
+Enhances RTI’s precision machining and collaborative engineering capabilities in the aerospace and defense
+market and provides access to the significant growth opportunities in the medical device market
+PITTSBURGH, Pa. –
+January 10, 2012 – RTI International Metals, Inc. (NYSE: RTI) (“RTI”), a global supplier of advanced titanium mill products and fabricated components, today announced that it has entered into a stock purchase agreement under
+which it will acquire Remmele Engineering, Inc. (“Remmele”) in a transaction valued at $182.5 million, with approximately $164.5 million in available cash and the assumption of approximately $18.0 million in debt. Remmele, acquired by
+Goldner Hawn Johnson & Morrison, Incorporated in 2007, provides precision machining and collaborative engineering, as well as other key technologies and services, for the aerospace and defense and medical device sectors. The acquisition is
+being financed from the deployment of RTI’s existing cash reserves. It is expected to close before the end of the first quarter of 2012 and be immediately accretive to earnings.
+The acquisition is expected to accelerate and dramatically transform RTI’s downstream fabrication strategy in the aerospace and defense sector while providing entrance to new contract manufacturing
+end markets, such as the fast-growing medical device market. Customers of the combined organization will benefit from the complementary strengths of RTI and Remmele as an integrated titanium manufacturer. Remmele’s expertise in engineering and
+precision machining of titanium for the medical device sector is expected to enhance RTI’s aerospace and defense capabilities, and RTI’s titanium manufacturing experience will help broaden the product offering to Remmele’s existing
+customers, and open the door to serving new customers.
+“I am pleased to have such a high quality organization become part of RTI.
+Remmele has a strong reputation among many of our shared aerospace and defense customers and holds the same standing in the medical device market,” said Dawne S. Hickton, Vice Chair, President, and CEO of RTI. “Our aerospace and defense
+customers are increasingly looking for partners that can provide a broader, more complete offering of titanium products and services alongside best in class engineering design, and this acquisition directly addresses that need. The addition of
+Remmele’s advanced manufacturing platform and expertise reinforces RTI’s position as the supplier of choice for advanced, high quality titanium fabricated products and precision machined components.”
+Transaction Highlights
+Upon the
+closing of the transaction, Remmele’s key senior leadership will remain with and continue to lead the Remmele organization.
+The deal is
+expected to be immediately accretive to RTI’s earnings per share, before including the anticipated benefit from any cost or revenue synergies. The combination is also expected to provide meaningful revenue synergies through the expanded product
+offering to existing and prospective customers.
+1
+Following the close of the transaction, it is expected that RTI’s cash, cash equivalents and highly
+liquid investments would total approximately $165 million, leaving ample liquidity to pursue future strategic initiatives.
+The proposed
+transaction is expected to close during the first quarter of 2012, subject to customary closing conditions, including regulatory approvals.
+Barclays Capital acted as financial advisor to RTI, and Buchanan Ingersoll & Rooney PC acted as RTI’s legal advisor. Greene
+Holcomb & Fisher LLC was the financial advisor to Remmele, and Faegre Baker Daniels LLP acted as the legal advisor.
+Conference
+Call / Webcast
+RTI will hold an analyst and investor call / webcast today, January 10, 2012, at 8:30 a.m. ET to discuss the
+acquisition. The webcast along with a presentation to investors can be accessed at the time of the call on RTI’s investor relations page at http://rtiintl.com/investor-relations.html. The conference call can also be accessed by dialing
+(888) 874-9470 (International Dial-In: (973) 935-8772). A replay will be available within 24 hours.
+Forward Looking Statement
+All statements in this release relating to matters that are not historical facts are forward-looking statements within the meaning of
+the Private Securities Litigation Reform Act of 1995. These forward-looking statements are subject to risks and uncertainties that could cause actual results to differ from those projected, anticipated or implied. These risks and uncertainties
+include, but are not limited to, the impact of global events on the commercial aerospace industry, actual build-rates, production schedules and titanium content per aircraft for commercial and military aerospace programs, military spending generally
+and in particular, demand from the Joint Strike Fighter program, the impact from Boeing 787 production delays, global economic conditions, the competitive nature of the markets for specialty metals, the ability of RTI to obtain an adequate supply of
+raw materials, the successful completion of RTI’s capital expansion projects, and other risks and uncertainties described and included in RTI’s filings with the Securities and Exchange Commission, including its Annual Report on Form 10-K
+for the year ended December 31, 2010 and the Quarterly Reports on Form 10-Q for the quarters ended March 31, 2011, June 30, 2011 and September 30, 2011, and the exhibits attached to those filings. Actual results can differ materially
+from those forecasted or expected. The information contained in this release is qualified by and should be read in conjunction with the statements and notes filed with the Securities and Exchange Commission on Forms 10-K and 10-Q, as may be amended
+from time to time. The forward-looking statements in this document are intended to be subject to the safe harbor protection provided by Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Securities Exchange Act
+of 1934, as amended. RTI undertakes no obligation to update or revise any forward-looking statements.
+RTI International Company
+Description
+RTI International Metals, Inc., headquartered in Pittsburgh, specializes in advanced titanium, meeting the requirements of
+the world’s most technologically sophisticated applications in commercial aerospace, defense, propulsion, energy, industrial, chemical, and medical markets.
+2
+For over 60 years, RTI has been taking titanium further through advanced manufacturing, engineering, machining, and forming processes. RTI delivers titanium mill products, extruded shapes,
+form-ready parts, and highly engineered components through our downstream integrated supply chain. RTI has locations in the United States, Canada, Europe, and Asia. To learn more about RTI International Metals, Inc., visit our website at
+www.rtiintl.com.
+Contacts
+Rich Leone
+Director – Investor Relations
+RTI International Metals, Inc.
+330-544-7622
+rleone@rtiintl.com
+Stan Neve
+de Mevergnies / Shahed Larson
+Brunswick Group
+212-333-3810
+3
